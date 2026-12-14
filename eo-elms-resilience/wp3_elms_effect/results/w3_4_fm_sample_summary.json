@@ -1,0 +1,63 @@
+{
+ "rows": 48000,
+ "unique_parcels": 37995,
+ "unique_parcels_clay": 14546,
+ "by_family": {
+  "Herbal leys": {
+   "comp": "B",
+   "positives": 3000,
+   "comparisons": 3000,
+   "clay_positives": 1000,
+   "clay_comparisons": 1000
+  },
+  "Cover crops": {
+   "comp": "B",
+   "positives": 3000,
+   "comparisons": 3000,
+   "clay_positives": 1000,
+   "clay_comparisons": 1000
+  },
+  "No-till": {
+   "comp": "B",
+   "positives": 3000,
+   "comparisons": 3000,
+   "clay_positives": 1000,
+   "clay_comparisons": 1000
+  },
+  "In-field flower and bird-food plots": {
+   "comp": "B",
+   "positives": 3000,
+   "comparisons": 3000,
+   "clay_positives": 1000,
+   "clay_comparisons": 1000
+  },
+  "Margins and corners": {
+   "comp": "B",
+   "positives": 3000,
+   "comparisons": 3000,
+   "clay_positives": 1000,
+   "clay_comparisons": 1000
+  },
+  "Grassland options": {
+   "comp": "B",
+   "positives": 3000,
+   "comparisons": 3000,
+   "clay_positives": 1000,
+   "clay_comparisons": 1000
+  },
+  "Buffer strips (control)": {
+   "comp": "A",
+   "positives": 3000,
+   "comparisons": 3000,
+   "clay_positives": 1000,
+   "clay_comparisons": 1000
+  },
+  "Management only (control)": {
+   "comp": "A",
+   "positives": 3000,
+   "comparisons": 3000,
+   "clay_positives": 1000,
+   "clay_comparisons": 1000
+  }
+ }
+}
