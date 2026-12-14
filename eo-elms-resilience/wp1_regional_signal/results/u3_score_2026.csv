@@ -1,0 +1,11 @@
+crop,cutoff,design,region,fields,nowcast_t_ha,lo80,hi80,mean_years,official,error,inside_80,baseline_error
+wheat,mid-July,D1 transfer,Eastern Scotland,1950,8.7,7.83,9.57,8.7,8.929719900914522,-0.23,True,-0.23
+wheat,mid-July,D1 transfer,Highlands and Islands,392,7.86,6.99,8.73,8.18,8.511528869192908,-0.652,True,-0.332
+wheat,mid-July,D1 transfer,North Eastern Scotland,867,8.77,7.9,9.65,8.94,9.403205235295234,-0.633,True,-0.463
+wheat,mid-July,D1 transfer,Northern Ireland,786,6.45,5.57,7.32,7.44,7.21576500192142,-0.766,True,0.224
+wheat,mid-July,D1 transfer,Southern Scotland,1270,8.28,7.4,9.15,8.44,8.354760337751248,-0.075,True,0.085
+wheat,end of August,D1 transfer,Eastern Scotland,1938,9.05,8.16,9.95,8.7,8.929719900914522,0.12,True,-0.23
+wheat,end of August,D1 transfer,Highlands and Islands,275,8.9,8.01,9.79,8.18,8.511528869192908,0.388,True,-0.332
+wheat,end of August,D1 transfer,North Eastern Scotland,836,9.29,8.4,10.18,8.94,9.403205235295234,-0.113,True,-0.463
+wheat,end of August,D1 transfer,Northern Ireland,716,7.22,6.32,8.11,7.44,7.21576500192142,0.004,True,0.224
+wheat,end of August,D1 transfer,Southern Scotland,1213,8.76,7.87,9.66,8.44,8.354760337751248,0.405,True,0.085

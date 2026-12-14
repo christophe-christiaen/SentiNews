@@ -1,0 +1,30 @@
+{
+ "official": {
+  "Scotland": 8.96164331861596,
+  "Eastern Scotland": 8.929719900914522,
+  "East Central Scotland": 9.676421783714076,
+  "Highlands and Islands": 8.511528869192908,
+  "West Central Scotland": 8.961622752397107,
+  "North Eastern Scotland": 9.403205235295234,
+  "Southern Scotland": 8.354760337751248,
+  "Northern Ireland": 7.21576500192142
+ },
+ "summary": {
+  "mid-July": {
+   "mean_error": -0.47120000000000006,
+   "rmse": 0.5424157077371562,
+   "coverage": 5,
+   "n": 5,
+   "rmse_baseline": 0.29492168451980605,
+   "skill": -0.8391855743680632
+  },
+  "end of August": {
+   "mean_error": 0.1608,
+   "rmse": 0.2614398592410882,
+   "coverage": 5,
+   "n": 5,
+   "rmse_baseline": 0.29492168451980605,
+   "skill": 0.11352785175234992
+  }
+ }
+}
