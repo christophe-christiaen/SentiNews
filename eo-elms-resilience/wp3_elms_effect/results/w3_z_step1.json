@@ -1,0 +1,135 @@
+{
+ "summary": {
+  "pre": {
+   "fields": 114327,
+   "s2_clear": {
+    "0.05": 8.5,
+    "0.25": 16.0,
+    "0.5": 19.482765298218435,
+    "0.75": 38.05151045701007
+   },
+   "s2_gap_mean": 0.22686023424038065,
+   "s2_clear_below_5_share": 7.872156183578682e-05,
+   "s1_n_median": 249.5,
+   "s1_gap_mean": 0.0,
+   "missing_s2": 0.0,
+   "missing_s1": 0.0,
+   "ood_share": {
+    "N": 0.0059740918593158224,
+    "AlphaEarth": 0.010977284455990274,
+    "TESSERA": 0.011160968100273776,
+    "Presto": 0.011362145424965232,
+    "OlmoEarth v1.3": 0.010863575533338582
+   },
+   "ood_missing": {
+    "N": 0.5392252048947318,
+    "AlphaEarth": 0.0,
+    "TESSERA": 6.122788142783419e-05,
+    "Presto": 0.0,
+    "OlmoEarth v1.3": 0.0
+   }
+  },
+  "y2020": {
+   "fields": 114327,
+   "s2_clear": {
+    "0.05": 12.45472174213619,
+    "0.25": 20.2936801744414,
+    "0.5": 26.077782209812526,
+    "0.75": 43.36397165336179
+   },
+   "s2_gap_mean": 0.16276994935579522,
+   "s2_clear_below_5_share": 0.00023616468550736045,
+   "s1_n_median": 220.0,
+   "s1_gap_mean": 0.0,
+   "missing_s2": 0.0,
+   "missing_s1": 0.0,
+   "ood_share": {
+    "N": 0.0012420513089646365,
+    "AlphaEarth": 0.01105600601782606,
+    "TESSERA": 0.011886955837203811,
+    "Presto": 0.010338765121100003,
+    "OlmoEarth v1.3": 0.010522448765383505
+   },
+   "ood_missing": {
+    "N": 0.9370577378921865,
+    "AlphaEarth": 0.0,
+    "TESSERA": 0.0001312026030596447,
+    "Presto": 0.0,
+    "OlmoEarth v1.3": 0.0
+   }
+  },
+  "post": {
+   "fields": 114327,
+   "s2_clear": {
+    "0.05": 15.139738911967182,
+    "0.25": 27.77630117054282,
+    "0.5": 33.0,
+    "0.75": 65.917291946842
+   },
+   "s2_gap_mean": 0.11067595581096329,
+   "s2_clear_below_5_share": 0.0,
+   "s1_n_median": 153.0,
+   "s1_gap_mean": 0.0,
+   "missing_s2": 0.0,
+   "missing_s1": 0.0,
+   "ood_share": {
+    "N": 0.002265431612829865,
+    "AlphaEarth": 0.0075922572970514406,
+    "TESSERA": 0.011134727579661847,
+    "Presto": 0.011073499698234013,
+    "OlmoEarth v1.3": 0.009306637977030798
+   },
+   "ood_missing": {
+    "N": 0.8772993256186202,
+    "AlphaEarth": 0.0,
+    "TESSERA": 0.0,
+    "Presto": 0.0,
+    "OlmoEarth v1.3": 0.0
+   }
+  }
+ },
+ "season": {
+  "N": "Sentinel-2 March\u2013August; Sentinel-1 whole farm season (October\u2013September)",
+  "AlphaEarth": "calendar year (January\u2013December), annual embedding",
+  "TESSERA": "calendar year, annual embedding from Sentinel-1 and -2 time series",
+  "Presto": "farm season October\u2013September, monthly inputs (sees winter)",
+  "OlmoEarth v1.3": "calendar year, twelve 30-day mosaics of Sentinel-1, -2 and Landsat"
+ },
+ "ood_rank_corr_post": {
+  "N": {
+   "N": 1.0,
+   "AlphaEarth": 0.378,
+   "TESSERA": 0.406,
+   "Presto": 0.332,
+   "OlmoEarth v1.3": 0.216
+  },
+  "AlphaEarth": {
+   "N": 0.378,
+   "AlphaEarth": 1.0,
+   "TESSERA": 0.326,
+   "Presto": 0.474,
+   "OlmoEarth v1.3": 0.506
+  },
+  "TESSERA": {
+   "N": 0.406,
+   "AlphaEarth": 0.326,
+   "TESSERA": 1.0,
+   "Presto": 0.105,
+   "OlmoEarth v1.3": 0.225
+  },
+  "Presto": {
+   "N": 0.332,
+   "AlphaEarth": 0.474,
+   "TESSERA": 0.105,
+   "Presto": 1.0,
+   "OlmoEarth v1.3": 0.422
+  },
+  "OlmoEarth v1.3": {
+   "N": 0.216,
+   "AlphaEarth": 0.506,
+   "TESSERA": 0.225,
+   "Presto": 0.422,
+   "OlmoEarth v1.3": 1.0
+  }
+ }
+}
