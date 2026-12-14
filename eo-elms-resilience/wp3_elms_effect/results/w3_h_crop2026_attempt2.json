@@ -1,0 +1,57 @@
+{
+ "check_2025": {
+  "wheat": {
+   "precision": 0.921,
+   "recall": 0.872,
+   "support": 145254.0
+  },
+  "winter barley": {
+   "precision": 0.767,
+   "recall": 0.603,
+   "support": 43659.0
+  },
+  "spring barley": {
+   "precision": 0.455,
+   "recall": 0.775,
+   "support": 30600.0
+  },
+  "other": {
+   "precision": 0.884,
+   "recall": 0.859,
+   "support": 161887.0
+  },
+  "accuracy": 0.828
+ },
+ "gate": 0.9,
+ "passes": {
+  "wheat": false,
+  "winter barley": false,
+  "spring barley": false
+ },
+ "confusion_2025": {
+  "wheat": {
+   "wheat": 126712,
+   "winter barley": 1822,
+   "spring barley": 1943,
+   "other": 7047
+  },
+  "winter barley": {
+   "wheat": 5359,
+   "winter barley": 26342,
+   "spring barley": 120,
+   "other": 2518
+  },
+  "spring barley": {
+   "wheat": 4142,
+   "winter barley": 11029,
+   "spring barley": 23717,
+   "other": 13281
+  },
+  "other": {
+   "wheat": 9041,
+   "winter barley": 4466,
+   "spring barley": 4820,
+   "other": 139041
+  }
+ }
+}

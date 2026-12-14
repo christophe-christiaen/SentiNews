@@ -86,8 +86,8 @@ def main():
         out['counts_2025_crome'] = te.crop.value_counts().to_dict()
     json.dump(out, open(os.path.join(RES, f'w3_h_crop2026{SUF}.json'), 'w'), indent=1)
     L = ['# W3-H 2026: crop labels from Sentinel-2 (CROME 2026 not yet published)' + (' — second attempt, with February–March establishment' if A2 else ''), '',
-         'Registered in [w3_h_harvest_protocol.md](w3_h_harvest_protocol.md) (record of 14 December 2026) before training. '
-         ('Second attempt after the first failed the gate ([w3_h_crop2026.md](w3_h_crop2026.md)); adds February–March clear, green and water date counts; trained 2018–2024. ' if A2 else '') + 'Gradient boosting on March–August NDVI/NDRE/NDMI plus the previous-year CROME crop; trained 2017–2024, tested on CROME 2025; '
+         'Registered in [w3_h_harvest_protocol.md](w3_h_harvest_protocol.md) (record of 14 December 2026) before training. ' +
+         ('Second attempt after the first failed the gate ([w3_h_crop2026.md](w3_h_crop2026.md)); adds February–March clear, green and water date counts; trained 2018–2024. ' if A2 else '') + 'Gradient boosting on March–August NDVI/NDRE/NDMI plus the previous-year CROME crop; ' + ('' if A2 else 'trained 2017–2024, ') + 'tested on CROME 2025; '
          f'a crop is used for 2026 only if precision and recall are both ≥ {GATE:.2f}. Labels are provisional until CROME 2026.', '',
          '| Crop | precision 2025 | recall 2025 | fields 2025 | gate |', '|---|---|---|---|---|']
     for c in labels:
