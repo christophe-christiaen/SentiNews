@@ -1,0 +1,378 @@
+{
+ "families": {
+  "Herbal leys": {
+   "comp": "B",
+   "n": 15870,
+   "dropped": 0,
+   "Istar": {
+    "N": 0.1704929267373655,
+    "AlphaEarth": 0.18558823681225345,
+    "TESSERA": 0.18994468684399746,
+    "Presto": 0.17131251913288847,
+    "OlmoEarth v1.3": 0.18066333699811288
+   },
+   "Istar_ceiling": 0.25170813267375247,
+   "headroom": 0.08121520593638698,
+   "spearman": {
+    "N | AlphaEarth": 0.7996270276060682,
+    "N | TESSERA": 0.8207386972370582,
+    "N | Presto": 0.8100939548722819,
+    "N | OlmoEarth v1.3": 0.8179459750398276,
+    "AlphaEarth | TESSERA": 0.8757609274732104,
+    "AlphaEarth | Presto": 0.7923307242312047,
+    "AlphaEarth | OlmoEarth v1.3": 0.8430387641461413,
+    "TESSERA | Presto": 0.7994312240917255,
+    "TESSERA | OlmoEarth v1.3": 0.8510088838463556,
+    "Presto | OlmoEarth v1.3": 0.8094799523799178
+   },
+   "jaccard_misses": {
+    "N | AlphaEarth": 0.558523173605656,
+    "N | TESSERA": 0.5689996045867932,
+    "N | Presto": 0.588470776621297,
+    "N | OlmoEarth v1.3": 0.5897435897435898,
+    "AlphaEarth | TESSERA": 0.6749683410721824,
+    "AlphaEarth | Presto": 0.554858934169279,
+    "AlphaEarth | OlmoEarth v1.3": 0.6156351791530945,
+    "TESSERA | Presto": 0.554858934169279,
+    "TESSERA | OlmoEarth v1.3": 0.6215774417654271,
+    "Presto | OlmoEarth v1.3": 0.5872
+   },
+   "picked_share": {
+    "N": 0.19880277252678008,
+    "AlphaEarth": 0.19911783238815375,
+    "TESSERA": 0.19659735349716445,
+    "Presto": 0.19880277252678008,
+    "OlmoEarth v1.3": 0.2066792690611216
+   },
+   "excess_headroom": -0.05518299628583512
+  },
+  "Cover crops": {
+   "comp": "B",
+   "n": 30000,
+   "dropped": 0,
+   "Istar": {
+    "N": 0.055584848888888816,
+    "AlphaEarth": 0.07235388444444446,
+    "TESSERA": 0.08721195111111113,
+    "Presto": 0.05663837777777769,
+    "OlmoEarth v1.3": 0.05922497333333343
+   },
+   "Istar_ceiling": 0.28138091555555567,
+   "headroom": 0.22579606666666685,
+   "spearman": {
+    "N | AlphaEarth": 0.44273923292837686,
+    "N | TESSERA": 0.453220613595134,
+    "N | Presto": 0.4639620126039578,
+    "N | OlmoEarth v1.3": 0.403062146070069,
+    "AlphaEarth | TESSERA": 0.5858539000287266,
+    "AlphaEarth | Presto": 0.4658717585847463,
+    "AlphaEarth | OlmoEarth v1.3": 0.5159969892751077,
+    "TESSERA | Presto": 0.4419388093337097,
+    "TESSERA | OlmoEarth v1.3": 0.49055566008283963,
+    "Presto | OlmoEarth v1.3": 0.42034889784349877
+   },
+   "jaccard_misses": {
+    "N | AlphaEarth": 0.2733446519524618,
+    "N | TESSERA": 0.27877237851662406,
+    "N | Presto": 0.29132231404958675,
+    "N | OlmoEarth v1.3": 0.2546002007360321,
+    "AlphaEarth | TESSERA": 0.3572204125950054,
+    "AlphaEarth | Presto": 0.2964563526361279,
+    "AlphaEarth | OlmoEarth v1.3": 0.3130252100840336,
+    "TESSERA | Presto": 0.2763784887678693,
+    "TESSERA | OlmoEarth v1.3": 0.29690472073318347,
+    "Presto | OlmoEarth v1.3": 0.2609280430396772
+   },
+   "picked_share": {
+    "N": 0.19973333333333335,
+    "AlphaEarth": 0.18953333333333333,
+    "TESSERA": 0.20903333333333332,
+    "Presto": 0.19326666666666667,
+    "OlmoEarth v1.3": 0.20843333333333333
+   },
+   "excess_headroom": 0.08939786444444475
+  },
+  "No-till": {
+   "comp": "B",
+   "n": 15540,
+   "dropped": 0,
+   "Istar": {
+    "N": 0.09358667547856747,
+    "AlphaEarth": 0.09844350693771542,
+    "TESSERA": 0.09965474575513189,
+    "Presto": 0.09088788181452268,
+    "OlmoEarth v1.3": 0.08041747207770378
+   },
+   "Istar_ceiling": 0.1959808705561601,
+   "headroom": 0.10239419507759262,
+   "spearman": {
+    "N | AlphaEarth": 0.6382316735098506,
+    "N | TESSERA": 0.7301998819729487,
+    "N | Presto": 0.6819447256284125,
+    "N | OlmoEarth v1.3": 0.6559599907695557,
+    "AlphaEarth | TESSERA": 0.7024603070062613,
+    "AlphaEarth | Presto": 0.655421861274941,
+    "AlphaEarth | OlmoEarth v1.3": 0.6491325985692188,
+    "TESSERA | Presto": 0.6964594521558006,
+    "TESSERA | OlmoEarth v1.3": 0.7044533972111944,
+    "Presto | OlmoEarth v1.3": 0.6396571769782718
+   },
+   "jaccard_misses": {
+    "N | AlphaEarth": 0.3668659866338375,
+    "N | TESSERA": 0.4208409506398538,
+    "N | Presto": 0.4018759018759019,
+    "N | OlmoEarth v1.3": 0.37169078715142956,
+    "AlphaEarth | TESSERA": 0.3983447283195394,
+    "AlphaEarth | Presto": 0.3692741367159972,
+    "AlphaEarth | OlmoEarth v1.3": 0.3592165092689752,
+    "TESSERA | Presto": 0.3958333333333333,
+    "TESSERA | OlmoEarth v1.3": 0.38637174455940065,
+    "Presto | OlmoEarth v1.3": 0.356369982547993
+   },
+   "picked_share": {
+    "N": 0.1956241956241956,
+    "AlphaEarth": 0.20566280566280568,
+    "TESSERA": 0.20398970398970398,
+    "Presto": 0.18983268983268983,
+    "OlmoEarth v1.3": 0.2048906048906049
+   },
+   "excess_headroom": -0.03400400714462948
+  },
+  "In-field flower and bird-food plots": {
+   "comp": "B",
+   "n": 30000,
+   "dropped": 0,
+   "Istar": {
+    "N": 0.07799272888888875,
+    "AlphaEarth": 0.08543447999999998,
+    "TESSERA": 0.10377968444444441,
+    "Presto": 0.07153503555555552,
+    "OlmoEarth v1.3": 0.08798232000000006
+   },
+   "Istar_ceiling": 0.3084985399999999,
+   "headroom": 0.23050581111111113,
+   "spearman": {
+    "N | AlphaEarth": 0.5784142942409047,
+    "N | TESSERA": 0.6244982623707758,
+    "N | Presto": 0.623813693671793,
+    "N | OlmoEarth v1.3": 0.5889345601677051,
+    "AlphaEarth | TESSERA": 0.6391163927679071,
+    "AlphaEarth | Presto": 0.5686192136855768,
+    "AlphaEarth | OlmoEarth v1.3": 0.5892030232751144,
+    "TESSERA | Presto": 0.5968622194178469,
+    "TESSERA | OlmoEarth v1.3": 0.622022129572469,
+    "Presto | OlmoEarth v1.3": 0.5683427700017142
+   },
+   "jaccard_misses": {
+    "N | AlphaEarth": 0.3155586739168567,
+    "N | TESSERA": 0.359680928208847,
+    "N | Presto": 0.3528138528138528,
+    "N | OlmoEarth v1.3": 0.3222849083215797,
+    "AlphaEarth | TESSERA": 0.36289296747228783,
+    "AlphaEarth | Presto": 0.3211203100228994,
+    "AlphaEarth | OlmoEarth v1.3": 0.3208876364917224,
+    "TESSERA | Presto": 0.33523233042549405,
+    "TESSERA | OlmoEarth v1.3": 0.3472247170828094,
+    "Presto | OlmoEarth v1.3": 0.31532795510347245
+   },
+   "picked_share": {
+    "N": 0.1878,
+    "AlphaEarth": 0.2032,
+    "TESSERA": 0.19936666666666666,
+    "Presto": 0.1874,
+    "OlmoEarth v1.3": 0.22223333333333334
+   },
+   "excess_headroom": 0.09410760888888903
+  },
+  "Margins and corners": {
+   "comp": "B",
+   "n": 30000,
+   "dropped": 0,
+   "Istar": {
+    "N": 0.007938955555555571,
+    "AlphaEarth": 0.005360097777777795,
+    "TESSERA": 0.004509497777777871,
+    "Presto": 0.008775093333333484,
+    "OlmoEarth v1.3": 0.005708191111111094
+   },
+   "Istar_ceiling": 0.23420869999999994,
+   "headroom": 0.22626974444444437,
+   "spearman": {
+    "N | AlphaEarth": 0.36890024438722246,
+    "N | TESSERA": 0.4839157188003507,
+    "N | Presto": 0.4293358595908176,
+    "N | OlmoEarth v1.3": 0.42595567950306185,
+    "AlphaEarth | TESSERA": 0.4080103004769003,
+    "AlphaEarth | Presto": 0.3692292694600325,
+    "AlphaEarth | OlmoEarth v1.3": 0.421595353426217,
+    "TESSERA | Presto": 0.4400878784320976,
+    "TESSERA | OlmoEarth v1.3": 0.4558546249051718,
+    "Presto | OlmoEarth v1.3": 0.3895607517812897
+   },
+   "jaccard_misses": {
+    "N | AlphaEarth": 0.26925029615840246,
+    "N | TESSERA": 0.31463628396143734,
+    "N | Presto": 0.29265770423991727,
+    "N | OlmoEarth v1.3": 0.2842465753424658,
+    "AlphaEarth | TESSERA": 0.2805190370496841,
+    "AlphaEarth | Presto": 0.26262626262626265,
+    "AlphaEarth | OlmoEarth v1.3": 0.28205128205128205,
+    "TESSERA | Presto": 0.2831479897348161,
+    "TESSERA | OlmoEarth v1.3": 0.29354949982752676,
+    "Presto | OlmoEarth v1.3": 0.26560917988525146
+   },
+   "picked_share": {
+    "N": 0.19183333333333333,
+    "AlphaEarth": 0.21416666666666667,
+    "TESSERA": 0.1849,
+    "Presto": 0.1912,
+    "OlmoEarth v1.3": 0.2179
+   },
+   "excess_headroom": 0.08987154222222227
+  },
+  "Grassland options": {
+   "comp": "B",
+   "n": 6662,
+   "dropped": 0,
+   "Istar": {
+    "N": 0.06937215702748145,
+    "AlphaEarth": 0.07718816560965225,
+    "TESSERA": 0.08243395714736734,
+    "Presto": 0.06799196543554664,
+    "OlmoEarth v1.3": 0.06728925198103985
+   },
+   "Istar_ceiling": 0.15475450047095396,
+   "headroom": 0.08538234344347251,
+   "spearman": {
+    "N | AlphaEarth": 0.790945175817161,
+    "N | TESSERA": 0.8134583396627995,
+    "N | Presto": 0.7938680418459293,
+    "N | OlmoEarth v1.3": 0.7942248408900721,
+    "AlphaEarth | TESSERA": 0.8338312856747523,
+    "AlphaEarth | Presto": 0.7802945433903696,
+    "AlphaEarth | OlmoEarth v1.3": 0.815842253788528,
+    "TESSERA | Presto": 0.7987414195434747,
+    "TESSERA | OlmoEarth v1.3": 0.827453463083622,
+    "Presto | OlmoEarth v1.3": 0.7839426332511611
+   },
+   "jaccard_misses": {
+    "N | AlphaEarth": 0.5613870665417057,
+    "N | TESSERA": 0.5761589403973509,
+    "N | Presto": 0.5657894736842105,
+    "N | OlmoEarth v1.3": 0.5340699815837937,
+    "AlphaEarth | TESSERA": 0.6112185686653772,
+    "AlphaEarth | Presto": 0.558465855940131,
+    "AlphaEarth | OlmoEarth v1.3": 0.5957854406130269,
+    "TESSERA | Presto": 0.5541044776119403,
+    "TESSERA | OlmoEarth v1.3": 0.5836501901140685,
+    "Presto | OlmoEarth v1.3": 0.558465855940131
+   },
+   "picked_share": {
+    "N": 0.19648754127889523,
+    "AlphaEarth": 0.20699489642749924,
+    "TESSERA": 0.18973281296907835,
+    "Presto": 0.19003302311618134,
+    "OlmoEarth v1.3": 0.21675172620834585
+   },
+   "excess_headroom": -0.05101585877874959
+  },
+  "Buffer strips (control)": {
+   "comp": "A",
+   "n": 30000,
+   "dropped": 0,
+   "Istar": {
+    "N": 0.008212671111111125,
+    "AlphaEarth": 0.018744608888888847,
+    "TESSERA": 0.019726582222222344,
+    "Presto": 0.010071159999999968,
+    "OlmoEarth v1.3": 0.017662742222222305
+   },
+   "Istar_ceiling": 0.13087623111111113,
+   "headroom": 0.12266356,
+   "spearman": {
+    "N | AlphaEarth": 0.5889824658939805,
+    "N | TESSERA": 0.6599385065462272,
+    "N | Presto": 0.6313767566384185,
+    "N | OlmoEarth v1.3": 0.569165915782692,
+    "AlphaEarth | TESSERA": 0.6731708135744868,
+    "AlphaEarth | Presto": 0.6021315634232574,
+    "AlphaEarth | OlmoEarth v1.3": 0.6820317125096665,
+    "TESSERA | Presto": 0.6492990937561822,
+    "TESSERA | OlmoEarth v1.3": 0.6536421119039698,
+    "Presto | OlmoEarth v1.3": 0.5684702994459191
+   },
+   "jaccard_misses": {
+    "N | AlphaEarth": 0.30140551795939613,
+    "N | TESSERA": 0.36239782016348776,
+    "N | Presto": 0.34216177523264135,
+    "N | OlmoEarth v1.3": 0.29265770423991727,
+    "AlphaEarth | TESSERA": 0.36363636363636365,
+    "AlphaEarth | Presto": 0.3229846533780208,
+    "AlphaEarth | OlmoEarth v1.3": 0.34480903711672944,
+    "TESSERA | Presto": 0.3562386980108499,
+    "TESSERA | OlmoEarth v1.3": 0.3321492007104796,
+    "Presto | OlmoEarth v1.3": 0.2973533990659056
+   },
+   "picked_share": {
+    "N": 0.19526666666666667,
+    "AlphaEarth": 0.20693333333333333,
+    "TESSERA": 0.1819,
+    "Presto": 0.18503333333333333,
+    "OlmoEarth v1.3": 0.23086666666666666
+   },
+   "excess_headroom": -0.013734642222222093
+  },
+  "Management only (control)": {
+   "comp": "A",
+   "n": 30000,
+   "dropped": 0,
+   "Istar": {
+    "N": 0.015088355555555655,
+    "AlphaEarth": 0.015085626666666574,
+    "TESSERA": 0.034413813333333265,
+    "Presto": 0.016676520000000083,
+    "OlmoEarth v1.3": 0.015117599999999953
+   },
+   "Istar_ceiling": 0.16522119999999985,
+   "headroom": 0.1501328444444442,
+   "spearman": {
+    "N | AlphaEarth": 0.5831130033849217,
+    "N | TESSERA": 0.6183382698040687,
+    "N | Presto": 0.5946232419476597,
+    "N | OlmoEarth v1.3": 0.5370174179561387,
+    "AlphaEarth | TESSERA": 0.6808071360666036,
+    "AlphaEarth | Presto": 0.5949860804800635,
+    "AlphaEarth | OlmoEarth v1.3": 0.6750638836444433,
+    "TESSERA | Presto": 0.6026016745505404,
+    "TESSERA | OlmoEarth v1.3": 0.6450447319095264,
+    "Presto | OlmoEarth v1.3": 0.5510912396020926
+   },
+   "jaccard_misses": {
+    "N | AlphaEarth": 0.3075313807531381,
+    "N | TESSERA": 0.32813883477952893,
+    "N | Presto": 0.3123359580052493,
+    "N | OlmoEarth v1.3": 0.2763784887678693,
+    "AlphaEarth | TESSERA": 0.37086455858161216,
+    "AlphaEarth | Presto": 0.321353065539112,
+    "AlphaEarth | OlmoEarth v1.3": 0.3701132626963829,
+    "TESSERA | Presto": 0.3246202755210173,
+    "TESSERA | OlmoEarth v1.3": 0.3335704125177809,
+    "Presto | OlmoEarth v1.3": 0.2902115947015311
+   },
+   "picked_share": {
+    "N": 0.20346666666666666,
+    "AlphaEarth": 0.19116666666666668,
+    "TESSERA": 0.19313333333333332,
+    "Presto": 0.1946,
+    "OlmoEarth v1.3": 0.21763333333333335
+   },
+   "excess_headroom": 0.013734642222222093
+  }
+ },
+ "summary": {
+  "null_headroom": 0.1363982022222221,
+  "median_jaccard_options": 0.3594487187389111,
+  "families_with_excess_headroom": 3,
+  "go": true
+ }
+}
