@@ -1,0 +1,94 @@
+# W3-Z: agentic geo — EO models that hand fields to each other
+
+**Status: registered 14 December 2026 by public commit (project lead's approval of the second draft), before Step 0 ran.**
+Steps 1–3 run only if Step 0 says go, and the hand-off design (Step 2) is registered separately before it is scored.
+Exploratory. Changes after registration go in the record at the end.
+
+## Why
+Every product so far detects the same five option families and falls into the same selection trap, and the
+complementarity test (Addendum 5, result of 14 December) showed that pooling the embeddings' features fails calibration
+by more than any single one. Pooling asks every model to speak about every field. A **hand-off** asks something
+different: each model answers only for the fields where it is competent, and passes the rest on. That can only help where
+models fail on *different* fields, and the programme has seen such cases:
+
+| Failure | Who could pick it up |
+|---|---|
+| Few clear Sentinel-2 views (cloud) | radar-based models (TerraMind with Sentinel-1, Presto) |
+| Winter actions (cover crops) | winter Presto, the only winter view to pass both checks |
+| Edge options (margins, corners) | Clay on field-edge chips, LiDAR (later registrations) |
+| An unprecedented season | nobody: flag and abstain |
+| Selection into schemes | nobody: shared by every model, so hand-off cannot fix it |
+
+**Question:** can EO models, handing fields to each other by rules fixed in advance, give calibrated detection on more
+fields, or better detection, than the best single product?
+
+## Step 0. Is there anything to hand off? (diagnostic, run first)
+From the cached out-of-fold predictions of the registered runs (N = Sentinel-2 + NDTI + Sentinel-1, AlphaEarth, TESSERA,
+Presto, OlmoEarth v1.3; TerraMind and Clay added when their run ends), per family in comparison B and for the two
+controls against never-treated land:
+- **Agreement:** Spearman correlation of the models' post-entry scores, field by field.
+- **Shared misses:** among positives, the overlap (Jaccard) of each pair's bottom-quartile fields.
+- **Headroom (upper bound, not a result):** I\* if each field took the score of whichever model ranked it best. This
+  uses labels, so it is only a ceiling on what any hand-off could gain.
+
+**Go/stop, fixed now:** Steps 1–3 are run only if, in at least two option families, the headroom over N is at least
+0.02 **and** the median pairwise Jaccard of misses is below 0.5. Otherwise the reading is "the models miss the same
+fields: little to hand off", and the study stops there.
+
+## Step 1. Competence signals (no labels)
+For each field, model and period, signals computed from inputs only:
+- **Data:** clear Sentinel-2 observations and the share of unfilled pixels in the season (from the composites and the
+  TerraMind/Clay run's quality files); Sentinel-1 availability.
+- **Season fit:** whether the family's action happens outside the model's season window (e.g. winter cover for a
+  summer composite).
+- **Out of range:** distance of the field's features from the training fields (as WP1's addendum E flag), per model.
+- **Geometry:** field width against the model's neighbourhood (point, 160 m, 320 m), for edge options.
+
+## Step 2. The hand-off design
+- **Drafted by a language model at design time only.** Given the registry of results files, the competence signals'
+  definitions and this protocol (no field-level labels or scores), `claude-opus-5-5` (temperature 0, full precision,
+  prompts and outputs logged) proposes, per family, an ordered hand-off: which model answers first, the competence
+  threshold at which it passes a field on, who is next, and when to abstain.
+- **The project lead reviews and edits it.** The draft, the edits and the final rules are published with the
+  registration, before any hand-off is scored. At run time no language model is involved: the rules are plain code.
+- **Comparison, a learned gate:** a logistic model on the competence signals, fitted within training regions only,
+  choosing which model's score to use for each field. It is held to the same checks, because a gate can learn selection.
+- **One scale:** each model's out-of-fold scores are calibrated to probabilities (isotonic, within training regions)
+  before scores from different models are mixed. The routing of a field is fixed across the pre, 2020 and post periods,
+  so I\* compares like with like.
+
+## Step 3. Evaluation (frame of the registered ΔAI run)
+Families, comparisons, seasons, leave-one-region-out, seed 29, 1,000 paired resamples within held-out regions, 10 km
+blocks beside, Holm across the six families.
+- **Coverage:** share of sample fields with an answer (not abstained).
+- **I\*** on answered fields, and on all fields with abstentions counted as chance.
+- **Calibration** (both controls within ±0.02) and **invariance** (|I\*(A) − I\*(B)| < 0.03) for the hand-off and
+  for the gate.
+
+## Readings (fixed in advance)
+| | Reading | Rule |
+|---|---|---|
+| R1 | **Hand-off adds** for a family | I\*(hand-off) − I\*(N) Holm interval above zero, on all fields, and the hand-off passes calibration and invariance |
+| R2 | **Hand-off extends coverage** | coverage higher than N's, I\* on answered fields not lower than N's by more than 0.01, and calibration passes |
+| R3 | **Design beats learning** | R1 or R2 holds for the rule hand-off and not for the gate (reported both ways) |
+| R4 | **Beats pooling** | reported against STACK, which already fails calibration |
+
+N, not AlphaEarth, is the reference: it is the best product that passes calibration. Expectation stated now, not a rule:
+hand-off extends coverage (cloudy fields, winter cover) more often than it raises I\*, and cannot fix selection.
+
+## What the system may not do
+- Change a registered threshold, seed, family or comparison; add a model that has not had its own registered run.
+- Use labels or outcomes anywhere in Steps 1–2 (Step 0's headroom is labelled as a ceiling, not a result).
+- Output per-parcel data, CUSTNAME, or ADAS beyond aggregates; reach the network beyond registered data sources.
+
+## Later, optional: answering policy questions from the record
+The first draft's question-answering agent (a language model routes a policy question to a registered analysis, applies
+its checks, and abstains when none fits) can sit on top of this, with its own test set written by the project lead. It
+is not part of this registration.
+
+## Record
+| Date | Entry | Type |
+|---|---|---|
+| 2026-12-14 | First draft (question-answering router) written for review | Draft |
+| 2026-12-14 | Rewritten around model hand-offs at the project lead's request, after the complementarity test result; router moved to "later" | Draft |
+| 2026-12-14 | **Approved by the project lead and registered; Step 0 clarified before it ran** ([`src/w3_z_step0.py`](../src/w3_z_step0.py)). (1) *Models and data:* N (dai_cache_ndti), AlphaEarth, TESSERA, Presto each alone (b9_cache, the block-bootstrap run), OlmoEarth v1.3 64-d (oe13_cache); cached out-of-fold predictions on the registered samples, rows aligned (AlphaEarth identical in all caches); fields missing in any model dropped. (2) *Scale:* percentile ranks within each model and feature set. (3) *Ceiling, made concrete:* one model per field, the same for the pre, pre+post and pre+2020 sets, chosen with labels (highest pre+post rank for positives, lowest for comparisons). (4) **Change from the draft, stated before running:** choosing with labels inflates I\* even where nothing can be detected, so the go rule uses *excess* headroom: headroom over N minus the mean headroom on the two negative controls. Go if excess headroom ≥ 0.02 in at least two option families and the median pairwise Jaccard of bottom-quarter misses among positives (option families) is below 0.5. Spearman correlations of pre+post ranks reported beside. Descriptive, no intervals. TerraMind and Clay join a repeat of Step 0 when their run ends | Approval; Step 0 registration |
