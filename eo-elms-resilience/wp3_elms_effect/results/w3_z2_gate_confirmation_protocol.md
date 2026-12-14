@@ -1,0 +1,72 @@
+# W3-Z2: confirming the learned gate on fields it has never seen
+
+**Status: registered 14 December 2026 by public commit (approved by the project lead without edits), before any fresh-field
+input was extracted or any part run.**
+Exploratory follow-up to W3-Z ([w3_z_agentic_geo_protocol.md](w3_z_agentic_geo_protocol.md), Step 3 result of 14 December).
+
+## Why
+In W3-Z Step 3 the registered rule hand-off added almost nothing, but the learned gate beside it passed calibration
+(+0.016, +0.019) and added over N in cover crops (+0.028), herbal leys (+0.021) and in-field plots (+0.014). It was the
+comparison arm, not the registered design; its margins were thin (management-only control +0.019 against 0.02; herbal-leys
+invariance 0.029 against 0.03); and it routes almost every field to an embedding, differently by sample, choosing with
+labels from the training regions. Two readings fit: the gate learned which model is competent where, or it learned a way
+round the control check on these particular samples. This protocol separates them.
+
+## What is frozen (no change allowed)
+The gate exactly as run in [`src/w3_z_step3.py`](../src/w3_z_step3.py) at commit e169edc: pool N, TESSERA, OlmoEarth v1.3
+(64-d); Step 1 signal definitions; isotonic calibration within training regions; multinomial logistic gate on the 15
+signals, target smallest Brier score of the calibrated pre+post score; fallback order; abstention as chance. Frame of the
+registered ΔAI run: periods (pre 2018–2019, 2020, post 2025), leave-one-region-out, HGB classifiers (200 iterations,
+random_state 0), seed 29, 1,000 paired resamples within held-out regions, 10 km blocks beside. Reference: N calibrated the
+same way.
+
+## Part A (confirmatory): fresh fields
+- **Fields:** only fields in no W3-4 sample (176,091 of 290,418 eligible). Drawn with the registered sampling procedure
+  (cap 15,000 positives, region-matched comparisons) but new seeds: positives 101, comparisons 102.
+- **Testable families:** those with at least 1,000 fresh positives. Of the three where the gate added: **cover crops (5,471)
+  and in-field plots (1,508)**. **Herbal leys has none** (all 7,935 were used) and cannot be confirmed on fresh fields; see
+  Part B. Controls: buffer strips (24,419 fresh) and management only (83,526); comparisons: 47,496 fresh management-only
+  and 71,249 fresh never-treated fields.
+- **Inputs needed first:** NDTI for the fresh sample fields (none extracted yet; the same Earth Engine script and settings
+  as the registered extraction); Step 1 signals for them; out-of-fold predictions of N, TESSERA and OlmoEarth on the new
+  samples. TESSERA and OlmoEarth embeddings already cover every fresh field.
+- **Confirmed, per testable family,** if all hold: (1) the gate passes calibration on the fresh controls (both within
+  ±0.02); (2) gate − N, Holm across the two families, interval above zero (parcels; 10 km blocks reported); (3) invariance
+  |I\*(A) − I\*(B)| < 0.03. **Not confirmed** otherwise; a failure of (1) alone is read as the gate getting round the check.
+- **Power, stated now:** in-field plots with 1,508 positives may be too small to confirm an effect of +0.014; a null there is
+  reported as inconclusive, not as a refutation, if the interval contains +0.014.
+
+## Part B (diagnostic, not confirmatory): is it competence?
+On the original W3-Z samples, so herbal leys is included.
+1. **Transferred gate:** fitted on the pooled other families (within training regions), applied to each family. If the gain
+   is competence, a gate that never saw the family should keep most of it.
+2. **Label-free gate:** the same logistic model, but the target is which model's calibrated score is most *confident*
+   (furthest from 0.5) on training fields, no labels. Keeps the routing idea without learning from outcomes.
+3. **Routing stability:** share of fields routed to the same model by the gate fitted on B and on A comparisons.
+
+Reported beside Part A, not used to confirm or refute.
+
+## Part C (exploratory): TerraMind and Clay in the pool
+When their extraction ends (expected about 20 December), the gate is rerun on the registered TerraMind/Clay subsample with
+the pool N, TESSERA, OlmoEarth, TerraMind (and Clay on its 1,000-positive subsample). These fields are not fresh, so this
+part cannot confirm anything; it reports whether a wider pool changes the gate's routing or gain.
+
+## Readings (fixed in advance)
+| | Reading | Rule |
+|---|---|---|
+| C1 | **Gate confirmed** for a family | Part A conditions (1)–(3) hold |
+| C2 | **Gate gets round the check** | Part A gain above zero but calibration fails on fresh controls |
+| C3 | **Not reproduced** | Part A interval excludes the Step 3 estimate, or is at or below zero with calibration passing |
+| C4 | **Competence, supporting** | transferred and label-free gates keep at least half the Step 3 gain (descriptive) |
+
+Expectation, not a rule: cover crops confirms or narrowly fails; herbal leys stays unconfirmed for want of fresh fields.
+
+## What the run may not do
+Change anything frozen above; add a model without its own registered run; use fresh-field labels anywhere before Part A is
+scored; publish per-parcel data. Per-parcel signals and predictions stay private.
+
+## Record
+| Date | Entry | Type |
+|---|---|---|
+| 2026-12-14 | Drafted after the W3-Z Step 3 result; for review | Draft |
+| 2026-12-14 | **Approved without edits and registered.** Order of work: (1) draw the fresh samples (seeds 101, 102) and publish their counts; (2) NDTI extraction for the fresh sample fields, started only with the project lead's go-ahead (Earth Engine run); (3) Step 1 signals and out-of-fold predictions; (4) score Part A, then Part B; (5) Part C after the TerraMind/Clay run ends | Registration |
