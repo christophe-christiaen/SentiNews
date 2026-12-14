@@ -81,7 +81,7 @@ def main():
         prev = np.zeros(n)
         for r in np.unique(reg):
             prev[reg == r] = y[reg != r].mean()
-        ood = lambda m: (w[f'ood_pct|{m}'].isna() | (w[f'ood_pct|{m}'] > OOD)).any(axis=1).values
+        ood = lambda m: (w[f'ood_pct|{m}'] > OOD).any(axis=1).values  # missing percentile = no trigger, as in the registered design's expected split
         trig = {'N': (w['s2_gap'] >= GAP).any(axis=1).values | ood('N') | ~has['N'],
                 'TESSERA': ood('TESSERA') | ~has['TESSERA'], 'OlmoEarth v1.3': ood('OlmoEarth v1.3') | ~has['OlmoEarth v1.3']}
         rh = np.where(~trig['N'], 0, np.where(~trig['TESSERA'], 1, np.where(~trig['OlmoEarth v1.3'], 2, -1)))
