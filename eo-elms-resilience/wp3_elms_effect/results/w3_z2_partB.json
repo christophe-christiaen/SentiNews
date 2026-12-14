@@ -1,0 +1,676 @@
+{
+ "results": {
+  "Herbal leys | B": {
+   "n": 15870,
+   "Istar": {
+    "N": 0.17244665522366054,
+    "gate": 0.1937635061814863,
+    "transferred": 0.1891404285528805,
+    "label-free": 0.19412626773378072
+   },
+   "route_share": {
+    "gate": {
+     "N": 6.30119722747322e-05,
+     "TESSERA": 0.9760554505356017,
+     "OlmoEarth v1.3": 0.023881537492123503,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.0,
+     "TESSERA": 0.4471959672337744,
+     "OlmoEarth v1.3": 0.5528040327662256,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.0001260239445494644,
+     "TESSERA": 0.9729678638941399,
+     "OlmoEarth v1.3": 0.026906112161310648,
+     "abstain": 0.0
+    }
+   }
+  },
+  "Herbal leys | A": {
+   "n": 15870,
+   "Istar": {
+    "N": 0.15839419130466548,
+    "gate": 0.16521076055490258,
+    "transferred": 0.15617964804617224,
+    "label-free": 0.16641341174293822
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.004158790170132325,
+     "TESSERA": 0.40094517958412096,
+     "OlmoEarth v1.3": 0.5948960302457467,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.002205419029615627,
+     "TESSERA": 0.29729048519218654,
+     "OlmoEarth v1.3": 0.7005040957781978,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.0020793950850661624,
+     "TESSERA": 0.5267800882167611,
+     "OlmoEarth v1.3": 0.47114051669817264,
+     "abstain": 0.0
+    }
+   }
+  },
+  "Cover crops | B": {
+   "n": 30000,
+   "Istar": {
+    "N": 0.05584433777777775,
+    "gate": 0.08357699111111117,
+    "transferred": 0.07224321999999994,
+    "label-free": 0.08505433111111094
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.0014,
+     "TESSERA": 0.9391,
+     "OlmoEarth v1.3": 0.0595,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.0,
+     "TESSERA": 0.5899333333333333,
+     "OlmoEarth v1.3": 0.4100666666666667,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.0032333333333333333,
+     "TESSERA": 0.9525,
+     "OlmoEarth v1.3": 0.04426666666666667,
+     "abstain": 0.0
+    }
+   }
+  },
+  "Cover crops | A": {
+   "n": 30000,
+   "Istar": {
+    "N": 0.047777382222222275,
+    "gate": 0.060449151111111044,
+    "transferred": 0.0491985399999999,
+    "label-free": 0.06087690444444449
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.0325,
+     "TESSERA": 0.5898666666666667,
+     "OlmoEarth v1.3": 0.3776333333333333,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.0037333333333333333,
+     "TESSERA": 0.3782333333333333,
+     "OlmoEarth v1.3": 0.6180333333333333,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.0345,
+     "TESSERA": 0.6467,
+     "OlmoEarth v1.3": 0.3188,
+     "abstain": 0.0
+    }
+   }
+  },
+  "No-till | B": {
+   "n": 15540,
+   "Istar": {
+    "N": 0.09208761712622715,
+    "gate": 0.09478424094254223,
+    "transferred": 0.09288728883323483,
+    "label-free": 0.09596793428839756
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.003796653796653797,
+     "TESSERA": 0.9555341055341056,
+     "OlmoEarth v1.3": 0.04066924066924067,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.0,
+     "TESSERA": 0.5496782496782496,
+     "OlmoEarth v1.3": 0.4503217503217503,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.006435006435006435,
+     "TESSERA": 0.9621621621621622,
+     "OlmoEarth v1.3": 0.031402831402831406,
+     "abstain": 0.0
+    }
+   }
+  },
+  "No-till | A": {
+   "n": 15540,
+   "Istar": {
+    "N": 0.07701334539172378,
+    "gate": 0.07306886036615756,
+    "transferred": 0.06766483803163337,
+    "label-free": 0.07345277434080522
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.0012226512226512227,
+     "TESSERA": 0.6896396396396396,
+     "OlmoEarth v1.3": 0.30913770913770916,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.008043758043758044,
+     "TESSERA": 0.3861003861003861,
+     "OlmoEarth v1.3": 0.6058558558558559,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.005276705276705276,
+     "TESSERA": 0.7269626769626769,
+     "OlmoEarth v1.3": 0.26776061776061777,
+     "abstain": 0.0
+    }
+   }
+  },
+  "In-field flower and bird-food plots | B": {
+   "n": 30000,
+   "Istar": {
+    "N": 0.0790733755555556,
+    "gate": 0.09330535111111127,
+    "transferred": 0.09572948222222222,
+    "label-free": 0.09550061333333337
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.0,
+     "TESSERA": 0.6927333333333333,
+     "OlmoEarth v1.3": 0.3072666666666667,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.0,
+     "TESSERA": 0.7000333333333333,
+     "OlmoEarth v1.3": 0.29996666666666666,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.007066666666666666,
+     "TESSERA": 0.7160666666666666,
+     "OlmoEarth v1.3": 0.27686666666666665,
+     "abstain": 0.0
+    }
+   }
+  },
+  "In-field flower and bird-food plots | A": {
+   "n": 30000,
+   "Istar": {
+    "N": 0.09298061555555548,
+    "gate": 0.10904421333333336,
+    "transferred": 0.10714148888888886,
+    "label-free": 0.10970989333333325
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.007533333333333334,
+     "TESSERA": 0.5903333333333334,
+     "OlmoEarth v1.3": 0.40213333333333334,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.006733333333333333,
+     "TESSERA": 0.3743666666666667,
+     "OlmoEarth v1.3": 0.6189,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.018366666666666667,
+     "TESSERA": 0.6508333333333334,
+     "OlmoEarth v1.3": 0.3308,
+     "abstain": 0.0
+    }
+   }
+  },
+  "Margins and corners | B": {
+   "n": 30000,
+   "Istar": {
+    "N": 0.0061221999999999666,
+    "gate": 0.004547944444444396,
+    "transferred": 0.005821384444444355,
+    "label-free": 0.005321271111111026
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.0,
+     "TESSERA": 0.0036,
+     "OlmoEarth v1.3": 0.9964,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.0,
+     "TESSERA": 0.9151333333333334,
+     "OlmoEarth v1.3": 0.08486666666666667,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.0,
+     "TESSERA": 0.010266666666666667,
+     "OlmoEarth v1.3": 0.9897333333333334,
+     "abstain": 0.0
+    }
+   }
+  },
+  "Margins and corners | A": {
+   "n": 30000,
+   "Istar": {
+    "N": 0.01758891555555553,
+    "gate": 0.021812617777777765,
+    "transferred": 0.027664308888888933,
+    "label-free": 0.021957195555555642
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.013566666666666666,
+     "TESSERA": 0.0012,
+     "OlmoEarth v1.3": 0.9852333333333333,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.007166666666666667,
+     "TESSERA": 0.6126666666666667,
+     "OlmoEarth v1.3": 0.38016666666666665,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.0069,
+     "TESSERA": 0.022933333333333333,
+     "OlmoEarth v1.3": 0.9701666666666666,
+     "abstain": 0.0
+    }
+   }
+  },
+  "Grassland options | B": {
+   "n": 6662,
+   "Istar": {
+    "N": 0.06958814430383464,
+    "gate": 0.06919690676298373,
+    "transferred": 0.07722245860303956,
+    "label-free": 0.0701737839123232
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.02236565595917142,
+     "TESSERA": 0.03827679375562894,
+     "OlmoEarth v1.3": 0.9393575502851996,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.0,
+     "TESSERA": 0.6589612728910237,
+     "OlmoEarth v1.3": 0.34103872710897626,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.04142900030021015,
+     "TESSERA": 0.10597418192734914,
+     "OlmoEarth v1.3": 0.8525968177724407,
+     "abstain": 0.0
+    }
+   }
+  },
+  "Grassland options | A": {
+   "n": 6662,
+   "Istar": {
+    "N": 0.09148667651865461,
+    "gate": 0.08431187030561138,
+    "transferred": 0.085138372003002,
+    "label-free": 0.086711794022853
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.0,
+     "TESSERA": 0.09906934854398079,
+     "OlmoEarth v1.3": 0.9009306514560192,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.0028519963974782347,
+     "TESSERA": 0.31912338637045934,
+     "OlmoEarth v1.3": 0.6780246172320624,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.004503152206544582,
+     "TESSERA": 0.15746022215550887,
+     "OlmoEarth v1.3": 0.8380366256379466,
+     "abstain": 0.0
+    }
+   }
+  },
+  "Buffer strips (control) | A": {
+   "n": 30000,
+   "Istar": {
+    "N": 0.008831213333333365,
+    "gate": 0.016140713333333334,
+    "transferred": 0.016945857777777795,
+    "label-free": 0.016406082222222285
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.0004,
+     "TESSERA": 0.0005,
+     "OlmoEarth v1.3": 0.9991,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.009,
+     "TESSERA": 0.4694333333333333,
+     "OlmoEarth v1.3": 0.5215666666666666,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.0,
+     "TESSERA": 0.004,
+     "OlmoEarth v1.3": 0.996,
+     "abstain": 0.0
+    }
+   }
+  },
+  "Management only (control) | A": {
+   "n": 30000,
+   "Istar": {
+    "N": 0.014701380000000097,
+    "gate": 0.018567720000000065,
+    "transferred": 0.028594853333333448,
+    "label-free": 0.020615595555555588
+   },
+   "route_share": {
+    "gate": {
+     "N": 0.017733333333333334,
+     "TESSERA": 0.1076,
+     "OlmoEarth v1.3": 0.8746666666666667,
+     "abstain": 0.0
+    },
+    "transferred": {
+     "N": 0.007266666666666667,
+     "TESSERA": 0.45316666666666666,
+     "OlmoEarth v1.3": 0.5395666666666666,
+     "abstain": 0.0
+    },
+    "label-free": {
+     "N": 0.0334,
+     "TESSERA": 0.1682,
+     "OlmoEarth v1.3": 0.7984,
+     "abstain": 0.0
+    }
+   }
+  }
+ },
+ "calibration": {
+  "N": {
+   "Buffer strips (control)": 0.008831213333333365,
+   "Management only (control)": 0.014701380000000097
+  },
+  "gate": {
+   "Buffer strips (control)": 0.016140713333333334,
+   "Management only (control)": 0.018567720000000065
+  },
+  "transferred": {
+   "Buffer strips (control)": 0.016945857777777795,
+   "Management only (control)": 0.028594853333333448
+  },
+  "label-free": {
+   "Buffer strips (control)": 0.016406082222222285,
+   "Management only (control)": 0.020615595555555588
+  }
+ },
+ "calibration_pass": {
+  "N": true,
+  "gate": true,
+  "transferred": false,
+  "label-free": false
+ },
+ "holm": {
+  "gate": {
+   "Herbal leys": {
+    "est": 0.02131685095782576,
+    "p_holm": 0.0,
+    "ci": [
+     0.00964357806792811,
+     0.03174815649437505
+    ]
+   },
+   "Cover crops": {
+    "est": 0.027732653333333412,
+    "p_holm": 0.0,
+    "ci": [
+     0.015911516885964996,
+     0.03973250233856156
+    ]
+   },
+   "In-field flower and bird-food plots": {
+    "est": 0.014231975555555665,
+    "p_holm": 0.0,
+    "ci": [
+     0.004360985246894571,
+     0.024638972642375915
+    ]
+   },
+   "No-till": {
+    "est": 0.00269662381631508,
+    "p_holm": 1.0,
+    "ci": [
+     -0.007085175279002715,
+     0.01348341470438384
+    ]
+   },
+   "Margins and corners": {
+    "est": -0.0015742555555555704,
+    "p_holm": 1.0,
+    "ci": [
+     -0.010682834248543358,
+     0.007470503399506182
+    ]
+   },
+   "Grassland options": {
+    "est": -0.00039123754085090834,
+    "p_holm": 1.0,
+    "ci": [
+     -0.012859245456141246,
+     0.010222094706421478
+    ]
+   }
+  },
+  "transferred": {
+   "Herbal leys": {
+    "est": 0.016693773329219952,
+    "p_holm": 0.0,
+    "ci": [
+     0.004566380461938825,
+     0.027632154567706
+    ]
+   },
+   "Cover crops": {
+    "est": 0.01639888222222219,
+    "p_holm": 0.0,
+    "ci": [
+     0.004845650080621167,
+     0.027625657047661338
+    ]
+   },
+   "In-field flower and bird-food plots": {
+    "est": 0.016656106666666615,
+    "p_holm": 0.0,
+    "ci": [
+     0.006802124231798364,
+     0.026567008601548918
+    ]
+   },
+   "Grassland options": {
+    "est": 0.007634314299204914,
+    "p_holm": 0.678,
+    "ci": [
+     -0.00715109476761906,
+     0.0216998607322366
+    ]
+   },
+   "Margins and corners": {
+    "est": -0.00030081555555561135,
+    "p_holm": 1.0,
+    "ci": [
+     -0.009791082505515036,
+     0.00888967076127006
+    ]
+   },
+   "No-till": {
+    "est": 0.0007996717070076764,
+    "p_holm": 1.0,
+    "ci": [
+     -0.00790101823006099,
+     0.01025009979418222
+    ]
+   }
+  },
+  "label-free": {
+   "Herbal leys": {
+    "est": 0.021679612510120183,
+    "p_holm": 0.0,
+    "ci": [
+     0.010002811680634733,
+     0.03210422602465833
+    ]
+   },
+   "Cover crops": {
+    "est": 0.029209993333333184,
+    "p_holm": 0.0,
+    "ci": [
+     0.01796040762525931,
+     0.041154660721112915
+    ]
+   },
+   "In-field flower and bird-food plots": {
+    "est": 0.01642723777777777,
+    "p_holm": 0.0,
+    "ci": [
+     0.0061185868144761615,
+     0.02628228235455193
+    ]
+   },
+   "No-till": {
+    "est": 0.0038803171621704102,
+    "p_holm": 1.0,
+    "ci": [
+     -0.005876865164361217,
+     0.01466089849134944
+    ]
+   },
+   "Margins and corners": {
+    "est": -0.000800928888888941,
+    "p_holm": 1.0,
+    "ci": [
+     -0.010056006949448595,
+     0.008390212182648578
+    ]
+   },
+   "Grassland options": {
+    "est": 0.000585639608488564,
+    "p_holm": 1.0,
+    "ci": [
+     -0.012006853506522613,
+     0.011028284983106379
+    ]
+   }
+  }
+ },
+ "invariance": {
+  "Herbal leys": {
+   "N": 0.014052463918995062,
+   "gate": 0.02855274562658372,
+   "transferred": 0.032960780506708254,
+   "label-free": 0.0277128559908425
+  },
+  "Cover crops": {
+   "N": 0.008066955555555477,
+   "gate": 0.02312784000000012,
+   "transferred": 0.02304468000000004,
+   "label-free": 0.024177426666666446
+  },
+  "No-till": {
+   "N": 0.015074271734503375,
+   "gate": 0.02171538057638467,
+   "transferred": 0.02522245080160146,
+   "label-free": 0.022515159947592345
+  },
+  "In-field flower and bird-food plots": {
+   "N": 0.013907239999999876,
+   "gate": 0.015738862222222094,
+   "transferred": 0.011412006666666641,
+   "label-free": 0.01420927999999988
+  },
+  "Margins and corners": {
+   "N": 0.011466715555555562,
+   "gate": 0.01726467333333337,
+   "transferred": 0.021842924444444578,
+   "label-free": 0.016635924444444616
+  },
+  "Grassland options": {
+   "N": 0.021898532214819966,
+   "gate": 0.015114963542627646,
+   "transferred": 0.007915913399962449,
+   "label-free": 0.0165380101105298
+  }
+ },
+ "stability": {
+  "Herbal leys": {
+   "fields": 7935,
+   "same_route": 0.4405797101449275
+  },
+  "Cover crops": {
+   "fields": 15000,
+   "same_route": 0.7304
+  },
+  "No-till": {
+   "fields": 7770,
+   "same_route": 0.832046332046332
+  },
+  "In-field flower and bird-food plots": {
+   "fields": 15000,
+   "same_route": 0.7688
+  },
+  "Margins and corners": {
+   "fields": 15000,
+   "same_route": 0.9809333333333333
+  },
+  "Grassland options": {
+   "fields": 3331,
+   "same_route": 0.8796157310117082
+  }
+ },
+ "C4": {
+  "Herbal leys": {
+   "transferred": true,
+   "label-free": true
+  },
+  "Cover crops": {
+   "transferred": true,
+   "label-free": true
+  },
+  "No-till": {
+   "transferred": false,
+   "label-free": true
+  },
+  "In-field flower and bird-food plots": {
+   "transferred": true,
+   "label-free": true
+  },
+  "Margins and corners": {
+   "transferred": false,
+   "label-free": false
+  },
+  "Grassland options": {
+   "transferred": false,
+   "label-free": false
+  }
+ }
+}
