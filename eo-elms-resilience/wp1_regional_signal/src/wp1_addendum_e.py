@@ -7,7 +7,7 @@ and cutoff; 2026 is a fair test of the flag only (inputs, no yields), and the E2
 Input   shared/data/weather/era5land_degreedays.parquet (fetch_era5land_degreedays.py) and the WP1 inputs
 Output  wp1_regional_signal/results/wp1_addendum_e.md, wp1_addendum_e.json
 """
-import json, os
+import json, os, sys
 import numpy as np, pandas as pd
 from sklearn.preprocessing import StandardScaler
 import wp1_nowcast as w
@@ -15,6 +15,8 @@ import wp1_addendum_b as ab
 import wp1_addendum_c as ac
 
 RES, D = w.RES, w.D
+FINAL = '--final' in sys.argv            # W1-D (record of 14 December 2026): illustration against Defra's final 2026 figures
+SUF = '_final' if FINAL else ''
 EXTREME = [2018, 2022, 2025]
 OTHER = [2017, 2019, 2020, 2021, 2023, 2024]
 LEVEL = 0.80
@@ -184,7 +186,7 @@ def main():
                   'E3 ext %d other %.2f' % (n_ext, oth), 'E4 cov %.2f ext %.2f vs %.2f' % (iv['coverage_weighted'], iv['extreme_weighted'], iv['extreme_unweighted']))
     # 2026: the flag (inputs only, a fair test) and the E2/E4 nowcast (illustration: Defra's provisional figures are known)
     check, preds = w.classify_2026(s2)
-    sc = pd.read_csv(os.path.join(RES, 'wp1_score_2026.csv'))
+    sc = pd.read_csv(os.path.join(RES, f'wp1_score_2026{SUF}.csv'))
     act = sc[sc.version.str.startswith('first')].drop_duplicates(['crop', 'region']).set_index(['crop', 'region']).actual
     for crop in w.CROPS:
         for cut, k in CUTS:
@@ -208,7 +210,7 @@ def main():
             out['illustration_2026'][key] = {'nowcast_mean': float(np.mean(nc)), 'defra_provisional_mean': float(np.nanmean(a)),
                                              'mean_error': float(np.nanmean(nc - a)), 'inside_80pct': int(np.nansum(inside)), 'regions': int(len(mt)),
                                              'infinite_intervals': int(np.isinf(q).sum())}
-    json.dump(out, open(os.path.join(RES, 'wp1_addendum_e.json'), 'w'), indent=1)
+    json.dump(out, open(os.path.join(RES, f'wp1_addendum_e{SUF}.json'), 'w'), indent=1)
     report(out)
 
 
@@ -248,14 +250,14 @@ def report(out):
           '| Crop · cutoff | regions flagged | flag worked (≥ half) |', '|---|---|---|']
     for k, v in out['flag_2026'].items():
         L.append(f"| {k} | {v['regions_flagged']} of {v['regions']} | {'**yes**' if v['flag_worked (at least half)'] else 'no'} |")
-    L += ['', '## 2026 nowcast with E2 and E4 (illustration only: Defra’s provisional figures were known when E was written)', '',
-          '| Crop · cutoff | nowcast, mean of regions | Defra provisional | error | regions inside the 80% interval |', '|---|---|---|---|---|']
+    L += ['', '## 2026 nowcast with E2 and E4 (illustration only: Defra’s provisional figures were known when E was written' + ('; scored here against the final figures of 10 December 2026' if FINAL else '') + ')', '',
+          '| Crop · cutoff | nowcast, mean of regions | Defra ' + ('final' if FINAL else 'provisional') + ' | error | regions inside the 80% interval |', '|---|---|---|---|---|']
     for k, v in out['illustration_2026'].items():
         L.append(f"| {k} | {v['nowcast_mean']:.2f} | {v['defra_provisional_mean']:.2f} | {f2(v['mean_error'])} | {v['inside_80pct']} of {v['regions']} |")
     L += ['', 'Limits: eight regions and nine seasons per crop; degree-days at the weather-cell centre, averaged over the crop’s '
           'parcels; the confirmatory test is the 2027 harvest; Defra’s final 2026 figures (10 December 2026) will replace the '
           'provisional ones in the illustration.']
-    open(os.path.join(RES, 'wp1_addendum_e.md'), 'w').write('\n'.join(L) + '\n')
+    open(os.path.join(RES, f'wp1_addendum_e{SUF}.md'), 'w').write('\n'.join(L) + '\n')
     print('\n'.join(L))
 
 
