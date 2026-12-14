@@ -7,7 +7,7 @@ around the parcel point, parallel interactive requests as gee_s2_interactive.py.
   Y-1, January, February of Y (monthly); n_* = clear scenes per period.
 Years 2018, 2019, 2020, 2025.
 
-Usage   python gee_s2_ndti.py --project PROJECT --parcels PARCELS.parquet [--workers 8]
+Usage   python gee_s2_ndti.py --project PROJECT --parcels PARCELS.parquet [--workers 8] [--out FOLDER]
 Output  shared/data/s2/gee_local_ndti/ndti_<square>_<year>.csv (per-parcel; not published)
 """
 import argparse, os, time
@@ -66,8 +66,8 @@ def one_chunk(sub, year, tries=10):
     raise RuntimeError(f'chunk failed after {tries} tries: {msg[:100]}')
 
 
-def square_year(t, sq, year, pool):
-    dst = os.path.join(OUT, f'ndti_{sq}_{year}.csv')
+def square_year(t, sq, year, pool, a_out=OUT):
+    dst = os.path.join(a_out, f'ndti_{sq}_{year}.csv')
     if os.path.exists(dst):
         return sq, year, 'exists', 0
     sub = t[t.sq == sq].reset_index(drop=True)
@@ -81,8 +81,9 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--project', required=True); ap.add_argument('--parcels', required=True)
     ap.add_argument('--workers', type=int, default=8); ap.add_argument('--parallel-squares', type=int, default=6)
     ap.add_argument('--only', help='one square_year, e.g. 10_8_2019 (test)')
+    ap.add_argument('--out', default=OUT, help='output folder (W3-Z2 fresh fields: gee_local_ndti_z2, so existing square files are not taken as done)')
     a = ap.parse_args()
-    init_ee(a.project); os.makedirs(OUT, exist_ok=True)
+    init_ee(a.project); os.makedirs(a.out, exist_ok=True)
     t = pd.read_parquet(a.parcels)
     t['sq'] = (t.x // g.SQUARE_M).astype(int).astype(str) + '_' + (t.y // g.SQUARE_M).astype(int).astype(str)
     jobs = [(sq, y) for sq in sorted(t.sq.unique()) for y in YEARS]
@@ -90,7 +91,7 @@ def main():
         sq, y = a.only.rsplit('_', 1); jobs = [(sq, int(y))]
     print(f'{len(jobs)} square-years, {len(t):,} parcels', flush=True); t0 = time.time()
     with ThreadPoolExecutor(a.workers) as pool, ThreadPoolExecutor(a.parallel_squares) as outer:
-        futs = [outer.submit(square_year, t, sq, y, pool) for sq, y in jobs]
+        futs = [outer.submit(square_year, t, sq, y, pool, a.out) for sq, y in jobs]
         for n, f in enumerate(as_completed(futs), 1):
             try:
                 sq, y, state, rows = f.result()
