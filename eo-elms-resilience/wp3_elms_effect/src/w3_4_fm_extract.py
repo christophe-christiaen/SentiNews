@@ -153,12 +153,22 @@ def embed(task, blk, C2, C1, Q, info):
 
 
 def main():
-    global P, TO_LL, TM, TMN, CLAY, CLM, CLS, CLAY_IDX, WAVES
+    global P, TO_LL, TM, TMN, CLAY, CLM, CLS, CLAY_IDX, WAVES, OUT, SEASONS
     ap = argparse.ArgumentParser(); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--workers', type=int, default=3)
+    # Options added 15 December 2026 for WP1 Addendum F (cutoff-bounded composites); defaults reproduce the W3-4 run exactly.
+    ap.add_argument('--sample', default=os.path.join(ROOT, 'shared', 'data', 'parcels', 'w3_4_fm_sample.parquet'))
+    ap.add_argument('--out', default=OUT)
+    ap.add_argument('--seasons', default=','.join(map(str, SEASONS)), help='comma-separated season years')
+    ap.add_argument('--end', default='07-31', help='composite end date MM-DD (start stays 15 April)')
     a = ap.parse_args()
+    OUT = a.out
+    SEASONS = {int(y): f'{int(y)}-04-15/{int(y)}-{a.end}' for y in a.seasons.split(',')}
     for d in ('tm', 'clay', 'qa'): os.makedirs(os.path.join(OUT, d), exist_ok=True)
     torch.manual_seed(0); torch.set_num_threads(4); torch.set_default_dtype(torch.float32)
-    S = pd.read_parquet(os.path.join(ROOT, 'shared', 'data', 'parcels', 'w3_4_fm_sample.parquet'))
+    S = pd.read_parquet(a.sample)
+    if 'year' in S.columns:                      # per-season sample (WP1 Addendum F): one season per call
+        assert len(SEASONS) == 1, 'a per-season sample needs exactly one --seasons value'
+        S = S[S.year.isin(SEASONS)]
     P = S.groupby('parcref').agg(lon=('lon', 'first'), lat=('lat', 'first'), clay=('clay', 'any')).reset_index()
     to_utm = pyproj.Transformer.from_crs(4326, CRS, always_xy=True); TO_LL = pyproj.Transformer.from_crs(CRS, 4326, always_xy=True)
     x, y = to_utm.transform(P.lon.values, P.lat.values)
