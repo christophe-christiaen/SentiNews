@@ -1,7 +1,7 @@
 # W2-5b protocol: is the AlphaEarth stress index (L1) a stress measure?
 
-**Status: DRAFT 16 December 2026, for approval. Nothing in this protocol has been computed. The only W2-5 statistics
-known are those in the W2-5 result row (published, c4ab376).**
+**Status: REGISTERED 17 December 2026, approved by the project lead, before any real-data statistic is computed. The
+only W2-5 statistics known are those in the W2-5 result row (published, c4ab376).**
 
 ## Why
 By the rules fixed in advance, W2-5 read **helps** for all three AI rungs on the drought-legacy task. The headline is
@@ -69,3 +69,4 @@ L1 with L0, and no placebo-axis index has been computed or looked at.
 | Date | Entry | Note |
 |---|---|---|
 | 2026-12-16 | Drafted after the W2-5 result, as the validity check proposed with its caution | For approval |
+| 2026-12-17 | **Approved by the project lead and registered** with the code (`wp2_resilience/src/w2_5b_l1_validity.py`, commit 409e14a). Synthetic code check run before registration (random embeddings, so no real L1 was read): V1 corr −0.000, V2 +0.000, every random-direction artefact about +0.123 (closed form +0.125), V4 +0.125; verdict as expected for noise. V2 counts 8 regions (London below 1,000 parcels, reported). Commit 409e14a carried the draft status line by a command error; the status and this row follow in the next commit, before the run | Registered |
