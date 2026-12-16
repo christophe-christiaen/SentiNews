@@ -42,6 +42,9 @@ look like legacy. This protocol tests whether a foundation-model stress index (i
 ## Reading, fixed in advance
 - **R1, AI reduces the artefact:** the L1 artefact is at most half the L0 artefact, and the bootstrap interval of
   (L0 artefact − L1 artefact) is above zero. Same rule for L1+ and L3a against L0.
+  *Amended 16 December 2026 (before the real run):* R1 also requires the rung's artefact to be below that of its
+  **noise twin**, the same rung built from random embeddings (seed 0), with the bootstrap interval of (twin − rung)
+  above zero. Twins are reported for every AI rung.
 - **R2, same substantive answer:** Anderson–Hsiao T1 within 0.05 of L0's for each rung (none should find a legacy
   that the indices and the MODIS long baseline rule out).
 - **R3, AI carries more field identity:** L1 shuffled-season placebo above L0's with the bootstrap interval of the
@@ -73,3 +76,4 @@ look like legacy. This protocol tests whether a foundation-model stress index (i
 |---|---|---|
 | 2026-12-15 | Drafted as the legacy-task row of the Paper 1 ladder | For approval |
 | 2026-12-15 | **Approved by the project lead and registered.** Before registration the L3a threshold was fixed from the data as the rule states: the median of `clear_looks` over all parcel-seasons 2017–2025 is **20** (quartiles 13 and 34; 3,432,600 parcel-seasons). The draft's placeholder of 6 was a guess and is replaced; only the distribution of `clear_looks` was read, no stress or legacy statistic | Registered |
+| 2026-12-16 | **Amendment approved by the project lead before the real run: noise twins added to R1.** The synthetic check (random embeddings, code test only) reproduced the closed form exactly (noise-L1 artefact +0.125; Anderson–Hsiao −0.022, as the WP2 simulation with no carry-over) but showed that **L3a built from random embeddings passes R1** (artefact +0.084 against L0's +0.176): switching a field between two indices across seasons breaks the shared error of its normal whatever the second index contains. R1 now also requires the rung's artefact to be below its noise twin's (same rung from random embeddings, seed 0; interval of the difference above zero). Also seen in the synthetic run: L0 on 2017–2025 (pooled +0.156, Anderson–Hsiao −0.020, shuffled +0.058, consistent with the published 2017–2026 values) and the shuffled placebo of a pure-noise index (+0.060), so the shuffled placebo is mostly short-normal artefact; R3 is unchanged | Amendment |
