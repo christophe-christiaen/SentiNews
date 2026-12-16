@@ -1,0 +1,766 @@
+{
+ "main": {
+  "admit": {
+   "N": {
+    "East Midlands": true,
+    "East of England": false,
+    "North East": false,
+    "North West": false,
+    "South East": true,
+    "South West": true,
+    "West Midlands": true,
+    "Yorkshire and the Humber": true
+   },
+   "TESSERA": {
+    "East Midlands": false,
+    "East of England": false,
+    "North East": false,
+    "North West": false,
+    "South East": false,
+    "South West": false,
+    "West Midlands": false,
+    "Yorkshire and the Humber": false
+   },
+   "OlmoEarth v1.3": {
+    "East Midlands": true,
+    "East of England": false,
+    "North East": false,
+    "North West": false,
+    "South East": false,
+    "South West": false,
+    "West Midlands": false,
+    "Yorkshire and the Humber": true
+   }
+  },
+  "audit_stat": {
+   "N": {
+    "East Midlands": {
+     "Buffer strips (control)": 0.0010801064819772055,
+     "Management only (control)": 0.008961621460745528
+    },
+    "East of England": {
+     "Buffer strips (control)": 0.014672991375761502,
+     "Management only (control)": 0.034229827366621945
+    },
+    "North East": {
+     "Buffer strips (control)": 0.006187906292162371,
+     "Management only (control)": 0.044517249103942724
+    },
+    "North West": {
+     "Buffer strips (control)": -0.05196629213483139,
+     "Management only (control)": -0.00683401822404861
+    },
+    "South East": {
+     "Buffer strips (control)": 0.009064235348099081,
+     "Management only (control)": 0.007564250252311555
+    },
+    "South West": {
+     "Buffer strips (control)": 0.008178483372421774,
+     "Management only (control)": 0.004959144000317495
+    },
+    "West Midlands": {
+     "Buffer strips (control)": 0.009171292209638082,
+     "Management only (control)": -0.002575693572012483
+    },
+    "Yorkshire and the Humber": {
+     "Buffer strips (control)": 0.01471017970458044,
+     "Management only (control)": 0.006883593483158812
+    }
+   },
+   "TESSERA": {
+    "East Midlands": {
+     "Buffer strips (control)": 0.014106236977987185,
+     "Management only (control)": 0.03924478002899767
+    },
+    "East of England": {
+     "Buffer strips (control)": 0.012417395315651558,
+     "Management only (control)": 0.04382043570937422
+    },
+    "North East": {
+     "Buffer strips (control)": 0.001171347970072345,
+     "Management only (control)": 0.06724350358422937
+    },
+    "North West": {
+     "Buffer strips (control)": 0.031688904494382,
+     "Management only (control)": -0.009770859388958275
+    },
+    "South East": {
+     "Buffer strips (control)": 0.028470765301468526,
+     "Management only (control)": 0.03791809813136526
+    },
+    "South West": {
+     "Buffer strips (control)": 0.012971503096999348,
+     "Management only (control)": 0.02003567644928228
+    },
+    "West Midlands": {
+     "Buffer strips (control)": 0.0362715950696022,
+     "Management only (control)": 0.015826297493064523
+    },
+    "Yorkshire and the Humber": {
+     "Buffer strips (control)": 0.011456300325281332,
+     "Management only (control)": 0.0382734996392976
+    }
+   },
+   "OlmoEarth v1.3": {
+    "East Midlands": {
+     "Buffer strips (control)": 0.01967327615314307,
+     "Management only (control)": 0.0184261039962208
+    },
+    "East of England": {
+     "Buffer strips (control)": 0.03001448743644164,
+     "Management only (control)": 0.02198943810884757
+    },
+    "North East": {
+     "Buffer strips (control)": -0.037685514534527065,
+     "Management only (control)": 0.00996583781362026
+    },
+    "North West": {
+     "Buffer strips (control)": 0.030811095505618002,
+     "Management only (control)": -0.0054940146507057586
+    },
+    "South East": {
+     "Buffer strips (control)": 0.015476990096163656,
+     "Management only (control)": 0.027445256032540444
+    },
+    "South West": {
+     "Buffer strips (control)": 0.027194584761561225,
+     "Management only (control)": 0.015956688673021246
+    },
+    "West Midlands": {
+     "Buffer strips (control)": 0.03739903777307085,
+     "Management only (control)": 0.028118673915547898
+    },
+    "Yorkshire and the Humber": {
+     "Buffer strips (control)": 0.017158854583266603,
+     "Management only (control)": 0.010287673477889947
+    }
+   }
+  },
+  "fam": {
+   "Herbal leys | B": {
+    "Istar": {
+     "router": 0.14325998612704272,
+     "N": 0.17244665522366054
+    },
+    "coverage": 0.6732199117832388,
+    "Istar_answered": 0.17013560802951344
+   },
+   "Herbal leys | A": {
+    "Istar": {
+     "router": 0.1354709757802942,
+     "N": 0.15839419130466548
+    },
+    "coverage": 0.6778197857592942,
+    "Istar_answered": 0.15752737565681685
+   },
+   "Cover crops | B": {
+    "Istar": {
+     "router": 0.03569729999999993,
+     "N": 0.05584433777777775
+    },
+    "coverage": 0.6477,
+    "Istar_answered": 0.05634734745452441
+   },
+   "Cover crops | A": {
+    "Istar": {
+     "router": 0.028588566666666648,
+     "N": 0.047777382222222275
+    },
+    "coverage": 0.6488333333333334,
+    "Istar_answered": 0.04017218518042842
+   },
+   "No-till | B": {
+    "Istar": {
+     "router": 0.07169569459144742,
+     "N": 0.09208761712622715
+    },
+    "coverage": 0.6718790218790219,
+    "Istar_answered": 0.08803651491929143
+   },
+   "No-till | A": {
+    "Istar": {
+     "router": 0.0666779879714241,
+     "N": 0.07701334539172378
+    },
+    "coverage": 0.672972972972973,
+    "Istar_answered": 0.07819477779217965
+   },
+   "In-field flower and bird-food plots | B": {
+    "Istar": {
+     "router": 0.05966626000000008,
+     "N": 0.0790733755555556
+    },
+    "coverage": 0.6512666666666667,
+    "Istar_answered": 0.07691423797242558
+   },
+   "In-field flower and bird-food plots | A": {
+    "Istar": {
+     "router": 0.061013515555555564,
+     "N": 0.09298061555555548
+    },
+    "coverage": 0.6511333333333333,
+    "Istar_answered": 0.0851756936500534
+   },
+   "Margins and corners | B": {
+    "Istar": {
+     "router": -0.0013315222222221035,
+     "N": 0.0061221999999999666
+    },
+    "coverage": 0.5883,
+    "Istar_answered": 0.00022160531330783773
+   },
+   "Margins and corners | A": {
+    "Istar": {
+     "router": 0.007179135555555827,
+     "N": 0.01758891555555553
+    },
+    "coverage": 0.5890666666666666,
+    "Istar_answered": 0.014644180701660292
+   },
+   "Grassland options | B": {
+    "Istar": {
+     "router": 0.059704056424006,
+     "N": 0.06958814430383464
+    },
+    "coverage": 0.6649654758330832,
+    "Istar_answered": 0.06644130670729531
+   },
+   "Grassland options | A": {
+    "Istar": {
+     "router": 0.07339079114611691,
+     "N": 0.09148667651865461
+    },
+    "coverage": 0.6639147403182227,
+    "Istar_answered": 0.0839820108286714
+   },
+   "Buffer strips (control) | A": {
+    "Istar": {
+     "router": 0.00024049111111101862,
+     "N": 0.008831213333333365
+    },
+    "coverage": 0.5899666666666666,
+    "Istar_answered": 0.008160891984614782
+   },
+   "Management only (control) | A": {
+    "Istar": {
+     "router": 0.004913188888888809,
+     "N": 0.014701380000000097
+    },
+    "coverage": 0.6309,
+    "Istar_answered": 0.009525100577010948
+   }
+  },
+  "controls_check": {
+   "Buffer strips (control)": {
+    "router": -0.0009136995575421691,
+    "N": 0.008901024271246505
+   },
+   "Management only (control)": {
+    "router": 0.005885078971480384,
+    "N": 0.014322082414499726
+   }
+  },
+  "share": {
+   "Herbal leys | B": {
+    "N": 0.6463768115942029,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.026843100189035917,
+    "abstain": 0.3267800882167612
+   },
+   "Herbal leys | A": {
+    "N": 0.6519848771266541,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.0258349086326402,
+    "abstain": 0.32218021424070575
+   },
+   "Cover crops | B": {
+    "N": 0.6093666666666666,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.03833333333333333,
+    "abstain": 0.3523
+   },
+   "Cover crops | A": {
+    "N": 0.6110333333333333,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.0378,
+    "abstain": 0.3511666666666667
+   },
+   "No-till | B": {
+    "N": 0.6309523809523809,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.040926640926640924,
+    "abstain": 0.3281209781209781
+   },
+   "No-till | A": {
+    "N": 0.634041184041184,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.03893178893178893,
+    "abstain": 0.327027027027027
+   },
+   "In-field flower and bird-food plots | B": {
+    "N": 0.6042333333333333,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.04703333333333334,
+    "abstain": 0.34873333333333334
+   },
+   "In-field flower and bird-food plots | A": {
+    "N": 0.6047,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.04643333333333333,
+    "abstain": 0.34886666666666666
+   },
+   "Margins and corners | B": {
+    "N": 0.5493,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.039,
+    "abstain": 0.4117
+   },
+   "Margins and corners | A": {
+    "N": 0.5503,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.038766666666666665,
+    "abstain": 0.4109333333333333
+   },
+   "Grassland options | B": {
+    "N": 0.6313419393575502,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.03362353647553287,
+    "abstain": 0.33503452416691687
+   },
+   "Grassland options | A": {
+    "N": 0.6301410987691384,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.03377364154908436,
+    "abstain": 0.33608525968177727
+   },
+   "Buffer strips (control) | A": {
+    "N": 0.5494666666666667,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.0405,
+    "abstain": 0.41003333333333336
+   },
+   "Management only (control) | A": {
+    "N": 0.5888333333333333,
+    "TESSERA": 0.0,
+    "OlmoEarth v1.3": 0.04206666666666667,
+    "abstain": 0.3691
+   }
+  },
+  "holm": {
+   "parcel": {
+    "Herbal leys": {
+     "est": -0.029186669096617823,
+     "p": 0.0,
+     "p_holm": 0.0,
+     "ci": [
+      -0.03837786855386229,
+      -0.020964870220179874
+     ]
+    },
+    "Cover crops": {
+     "est": -0.02014703777777782,
+     "p": 0.0,
+     "p_holm": 0.0,
+     "ci": [
+      -0.027118459502069408,
+      -0.012860898475650764
+     ]
+    },
+    "No-till": {
+     "est": -0.020391922534779727,
+     "p": 0.0,
+     "p_holm": 0.0,
+     "ci": [
+      -0.027355868130818223,
+      -0.012305822583761648
+     ]
+    },
+    "In-field flower and bird-food plots": {
+     "est": -0.01940711555555552,
+     "p": 0.0,
+     "p_holm": 0.0,
+     "ci": [
+      -0.0257209586255357,
+      -0.01291890696862088
+     ]
+    },
+    "Margins and corners": {
+     "est": -0.00745372222222207,
+     "p": 0.012,
+     "p_holm": 0.024,
+     "ci": [
+      -0.014120789731113772,
+      -0.0011070818589199198
+     ]
+    },
+    "Grassland options": {
+     "est": -0.00988408787982864,
+     "p": 0.03,
+     "p_holm": 0.03,
+     "ci": [
+      -0.018341696862777073,
+      -0.0009468979443883984
+     ]
+    }
+   },
+   "block_10km": {
+    "Herbal leys": {
+     "est": -0.029186669096617823,
+     "p": 0.0,
+     "p_holm": 0.0,
+     "ci": [
+      -0.04138511748563309,
+      -0.017259110907692318
+     ]
+    },
+    "Cover crops": {
+     "est": -0.02014703777777782,
+     "p": 0.0,
+     "p_holm": 0.0,
+     "ci": [
+      -0.02853259348302984,
+      -0.010710130660737687
+     ]
+    },
+    "No-till": {
+     "est": -0.020391922534779727,
+     "p": 0.0,
+     "p_holm": 0.0,
+     "ci": [
+      -0.03687747728007476,
+      -0.005642107953809125
+     ]
+    },
+    "In-field flower and bird-food plots": {
+     "est": -0.01940711555555552,
+     "p": 0.0,
+     "p_holm": 0.0,
+     "ci": [
+      -0.0274274382884249,
+      -0.01061039823736513
+     ]
+    },
+    "Margins and corners": {
+     "est": -0.00745372222222207,
+     "p": 0.028,
+     "p_holm": 0.056,
+     "ci": [
+      -0.014561569661279476,
+      5.7273067962635166e-05
+     ]
+    },
+    "Grassland options": {
+     "est": -0.00988408787982864,
+     "p": 0.076,
+     "p_holm": 0.076,
+     "ci": [
+      -0.02024522572144594,
+      0.0009820370728437608
+     ]
+    }
+   }
+  }
+ },
+ "calibrated": true,
+ "reduces_to_N": false,
+ "other_tool_share": 0.03762665737631273,
+ "reading": {
+  "Herbal leys": {
+   "R_adds": false,
+   "invariance": 0.007789010346748504
+  },
+  "Cover crops": {
+   "R_adds": false,
+   "invariance": 0.007108733333333284,
+   "R_confirmed": null
+  },
+  "No-till": {
+   "R_adds": false,
+   "invariance": 0.005017706620023321
+  },
+  "In-field flower and bird-food plots": {
+   "R_adds": false,
+   "invariance": 0.0013472555555554822,
+   "R_confirmed": null
+  },
+  "Margins and corners": {
+   "R_adds": false,
+   "invariance": 0.00851065777777793
+  },
+  "Grassland options": {
+   "R_adds": false,
+   "invariance": 0.013686734722110905
+  }
+ },
+ "grid": {
+  "tau=0.01 gap=0.33": {
+   "controls_check": {
+    "Buffer strips (control)": -0.0031371909891581007,
+    "Management only (control)": 0.002972160518161293
+   },
+   "coverage": {
+    "Herbal leys": 0.42551984877126653,
+    "Cover crops": 0.37916666666666665,
+    "No-till": 0.4494208494208494,
+    "In-field flower and bird-food plots": 0.38116666666666665,
+    "Margins and corners": 0.39413333333333334,
+    "Grassland options": 0.39192434704293005
+   },
+   "Istar_answered": {
+    "Herbal leys": 0.1767353772039899,
+    "Cover crops": 0.04986018104583656,
+    "No-till": 0.07695058528222343,
+    "In-field flower and bird-food plots": 0.0775490578040785,
+    "Margins and corners": 0.0012080748695042498,
+    "Grassland options": 0.05875959019241428
+   }
+  },
+  "tau=0.01 gap=0.4": {
+   "controls_check": {
+    "Buffer strips (control)": -0.002237708171225594,
+    "Management only (control)": 0.007722810709283601
+   },
+   "coverage": {
+    "Herbal leys": 0.49495904221802145,
+    "Cover crops": 0.44606666666666667,
+    "No-till": 0.5263835263835264,
+    "In-field flower and bird-food plots": 0.4493333333333333,
+    "Margins and corners": 0.4598,
+    "Grassland options": 0.4597718402882017
+   },
+   "Istar_answered": {
+    "Herbal leys": 0.17413820011450065,
+    "Cover crops": 0.053140740458133884,
+    "No-till": 0.07825115061858534,
+    "In-field flower and bird-food plots": 0.07483567280963188,
+    "Margins and corners": 0.004305374008354068,
+    "Grassland options": 0.06510868110063328
+   }
+  },
+  "tau=0.01 gap=0.5": {
+   "controls_check": {
+    "Buffer strips (control)": 0.001614903700439707,
+    "Management only (control)": 0.007137293926750776
+   },
+   "coverage": {
+    "Herbal leys": 0.5625078764965343,
+    "Cover crops": 0.5054333333333333,
+    "No-till": 0.5942084942084942,
+    "In-field flower and bird-food plots": 0.5104666666666666,
+    "Margins and corners": 0.5162,
+    "Grassland options": 0.516061242870009
+   },
+   "Istar_answered": {
+    "Herbal leys": 0.1684975979349027,
+    "Cover crops": 0.05525908153793535,
+    "No-till": 0.08161556142180593,
+    "In-field flower and bird-food plots": 0.07465533220233866,
+    "Margins and corners": 0.003722852256275444,
+    "Grassland options": 0.06653936545240902
+   }
+  },
+  "tau=0.02 gap=0.33": {
+   "controls_check": {
+    "Buffer strips (control)": -0.003275970283758922,
+    "Management only (control)": 0.002010799294443366
+   },
+   "coverage": {
+    "Herbal leys": 0.6245746691871455,
+    "Cover crops": 0.6079666666666667,
+    "No-till": 0.6247747747747747,
+    "In-field flower and bird-food plots": 0.6165333333333334,
+    "Margins and corners": 0.5503333333333333,
+    "Grassland options": 0.6223356349444611
+   },
+   "Istar_answered": {
+    "Herbal leys": 0.17364218131142728,
+    "Cover crops": 0.056439662948784775,
+    "No-till": 0.08945500682444596,
+    "In-field flower and bird-food plots": 0.08042672181927857,
+    "Margins and corners": -0.003385569432265534,
+    "Grassland options": 0.06270000011635535
+   }
+  },
+  "tau=0.02 gap=0.4": {
+   "controls_check": {
+    "Buffer strips (control)": -0.0009136995575421691,
+    "Management only (control)": 0.005885078971480384
+   },
+   "coverage": {
+    "Herbal leys": 0.6732199117832388,
+    "Cover crops": 0.6477,
+    "No-till": 0.6718790218790219,
+    "In-field flower and bird-food plots": 0.6512666666666667,
+    "Margins and corners": 0.5883,
+    "Grassland options": 0.6649654758330832
+   },
+   "Istar_answered": {
+    "Herbal leys": 0.17013560802951344,
+    "Cover crops": 0.05634734745452441,
+    "No-till": 0.08803651491929143,
+    "In-field flower and bird-food plots": 0.07691423797242558,
+    "Margins and corners": 0.00022160531330783773,
+    "Grassland options": 0.06644130670729531
+   }
+  },
+  "tau=0.02 gap=0.5": {
+   "controls_check": {
+    "Buffer strips (control)": 0.002668063494550177,
+    "Management only (control)": 0.006810045637833051
+   },
+   "coverage": {
+    "Herbal leys": 0.7294896030245747,
+    "Cover crops": 0.6873,
+    "No-till": 0.7164736164736165,
+    "In-field flower and bird-food plots": 0.6859333333333333,
+    "Margins and corners": 0.6215666666666667,
+    "Grassland options": 0.704443110177124
+   },
+   "Istar_answered": {
+    "Herbal leys": 0.16706792774733648,
+    "Cover crops": 0.053778718940806325,
+    "No-till": 0.0890242669212914,
+    "In-field flower and bird-food plots": 0.07585460715980352,
+    "Margins and corners": -0.0008518500801839579,
+    "Grassland options": 0.06751952286403629
+   }
+  },
+  "tau=0.03 gap=0.33": {
+   "controls_check": {
+    "Buffer strips (control)": -0.0011821318635486522,
+    "Management only (control)": 0.004894302738135403
+   },
+   "coverage": {
+    "Herbal leys": 0.7183994959042218,
+    "Cover crops": 0.6721333333333334,
+    "No-till": 0.6993564993564994,
+    "In-field flower and bird-food plots": 0.6698333333333333,
+    "Margins and corners": 0.6097666666666667,
+    "Grassland options": 0.6862803962773941
+   },
+   "Istar_answered": {
+    "Herbal leys": 0.17542127890051118,
+    "Cover crops": 0.05813777440587553,
+    "No-till": 0.09009543627005068,
+    "In-field flower and bird-food plots": 0.08061272122091723,
+    "Margins and corners": -0.0024677164826872877,
+    "Grassland options": 0.06553963193687362
+   }
+  },
+  "tau=0.03 gap=0.4": {
+   "controls_check": {
+    "Buffer strips (control)": 0.00012936236544358604,
+    "Management only (control)": 0.00805414581772046
+   },
+   "coverage": {
+    "Herbal leys": 0.7408947700063012,
+    "Cover crops": 0.6901,
+    "No-till": 0.7206563706563707,
+    "In-field flower and bird-food plots": 0.6860666666666667,
+    "Margins and corners": 0.6247,
+    "Grassland options": 0.7089462623836685
+   },
+   "Istar_answered": {
+    "Herbal leys": 0.17155354973677528,
+    "Cover crops": 0.05583203750646526,
+    "No-till": 0.08893334269807351,
+    "In-field flower and bird-food plots": 0.07768498122634415,
+    "Margins and corners": 0.0003017114001763188,
+    "Grassland options": 0.06847344656677445
+   }
+  },
+  "tau=0.03 gap=0.5": {
+   "controls_check": {
+    "Buffer strips (control)": 0.0028026325747920744,
+    "Management only (control)": 0.007976513065040547
+   },
+   "coverage": {
+    "Herbal leys": 0.7617517328292376,
+    "Cover crops": 0.7056333333333333,
+    "No-till": 0.7375804375804376,
+    "In-field flower and bird-food plots": 0.7002,
+    "Margins and corners": 0.6358666666666667,
+    "Grassland options": 0.7227559291504053
+   },
+   "Istar_answered": {
+    "Herbal leys": 0.16893043552089237,
+    "Cover crops": 0.05377641618463258,
+    "No-till": 0.0890178876118114,
+    "In-field flower and bird-food plots": 0.0766669391645487,
+    "Margins and corners": -0.0011394115469623989,
+    "Grassland options": 0.06718841873959613
+   }
+  }
+ },
+ "fresh": {
+  "fam": {
+   "Buffer strips (control) | A": {
+    "Istar": {
+     "router": 0.006354488888888898,
+     "N": 0.007422611111111199
+    },
+    "coverage": 0.5839666666666666
+   },
+   "Cover crops | A": {
+    "Istar": {
+     "router": 0.032581707887596956,
+     "N": 0.0483693435362027
+    },
+    "coverage": 0.6693474684701152
+   },
+   "Cover crops | B": {
+    "Istar": {
+     "router": 0.051314735368265474,
+     "N": 0.06566801220145457
+    },
+    "coverage": 0.6687077316761104
+   },
+   "In-field flower and bird-food plots | A": {
+    "Istar": {
+     "router": 0.07972093133702474,
+     "N": 0.11668053317760607
+    },
+    "coverage": 0.6329575596816976
+   },
+   "In-field flower and bird-food plots | B": {
+    "Istar": {
+     "router": 0.08022509480823736,
+     "N": 0.10831489351223178
+    },
+    "coverage": 0.6385941644562334
+   },
+   "Management only (control) | A": {
+    "Istar": {
+     "router": 0.00815232444444458,
+     "N": 0.017723122222222165
+    },
+    "coverage": 0.6209333333333333
+   }
+  },
+  "controls": {
+   "Buffer strips (control)": 0.006354488888888898,
+   "Management only (control)": 0.00815232444444458
+  },
+  "holm": {
+   "Cover crops": {
+    "est": -0.0143532768331891,
+    "p": 0.0,
+    "p_holm": 0.0,
+    "ci": [
+     -0.024722660799999407,
+     -0.003954240845971627
+    ]
+   },
+   "In-field flower and bird-food plots": {
+    "est": -0.028089798703994417,
+    "p": 0.004,
+    "p_holm": 0.004,
+    "ci": [
+     -0.04977925292932131,
+     -0.00785192668199616
+    ]
+   }
+  }
+ },
+ "fresh_calibrated": true
+}
