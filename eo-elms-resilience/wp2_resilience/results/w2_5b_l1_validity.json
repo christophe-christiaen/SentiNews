@@ -1,0 +1,274 @@
+{
+ "V1": {
+  "corr": 0.1668585709042335,
+  "ci": [
+   0.16175022122799787,
+   0.1713853766658461
+  ],
+  "n": 3428296,
+  "corr_raw_projection": 0.17456397588854403,
+  "ci_raw": [
+   0.16951021379686568,
+   0.179184918655091
+  ],
+  "passes": true
+ },
+ "V2": {
+  "diff": -1.6791699606652362,
+  "ci": [
+   -1.7085765675962417,
+   -1.6548286233929261
+  ],
+  "by_region": {
+   "East Midlands": {
+    "diff": -1.7525926864739236,
+    "parcels": 70170,
+    "shock_seasons": 140340
+   },
+   "East of England": {
+    "diff": -1.7849333431060188,
+    "parcels": 90492,
+    "shock_seasons": 183002
+   },
+   "London": {
+    "diff": -1.7615244398333114,
+    "parcels": 357,
+    "shock_seasons": 889
+   },
+   "North East": {
+    "diff": -1.41400498674334,
+    "parcels": 18425,
+    "shock_seasons": 39573
+   },
+   "North West": {
+    "diff": -0.8557450935014298,
+    "parcels": 12898,
+    "shock_seasons": 25439
+   },
+   "South East": {
+    "diff": -1.7550101520700094,
+    "parcels": 44680,
+    "shock_seasons": 103450
+   },
+   "South West": {
+    "diff": -1.6799036245607322,
+    "parcels": 48860,
+    "shock_seasons": 111547
+   },
+   "West Midlands": {
+    "diff": -2.0142268886769603,
+    "parcels": 41184,
+    "shock_seasons": 83226
+   },
+   "Yorkshire and the Humber": {
+    "diff": -1.4367639690754275,
+    "parcels": 54175,
+    "shock_seasons": 105586
+   }
+  },
+  "negative_regions": 8,
+  "regions_counted": 8,
+  "passes": true
+ },
+ "V3": {
+  "placebo": [
+   {
+    "pooled": 0.2589630528509196,
+    "anderson_hsiao": 0.07612838211707186,
+    "artefact": 0.18283467073384774,
+    "axis": "random seed 100"
+   },
+   {
+    "pooled": 0.1043933099057014,
+    "anderson_hsiao": -0.10534678262585861,
+    "artefact": 0.20974009253156,
+    "axis": "random seed 101"
+   },
+   {
+    "pooled": 0.02331015646477903,
+    "anderson_hsiao": -0.09215070394647885,
+    "artefact": 0.11546086041125789,
+    "axis": "random seed 102"
+   },
+   {
+    "pooled": 0.09176546235375475,
+    "anderson_hsiao": -0.0883735737883356,
+    "artefact": 0.18013903614209037,
+    "axis": "random seed 103"
+   },
+   {
+    "pooled": 0.12262606545349208,
+    "anderson_hsiao": -0.09624050618034184,
+    "artefact": 0.21886657163383394,
+    "axis": "random seed 104"
+   },
+   {
+    "pooled": 0.09772694750173859,
+    "anderson_hsiao": -0.06649146822190355,
+    "artefact": 0.16421841572364215,
+    "axis": "random seed 105"
+   },
+   {
+    "pooled": 0.3734576113232246,
+    "anderson_hsiao": 0.1507639179131559,
+    "artefact": 0.22269369341006867,
+    "axis": "random seed 106"
+   },
+   {
+    "pooled": 0.00581537448105909,
+    "anderson_hsiao": -0.11321147857347727,
+    "artefact": 0.11902685305453636,
+    "axis": "random seed 107"
+   },
+   {
+    "pooled": 0.26644026587840125,
+    "anderson_hsiao": 0.019451508870515322,
+    "artefact": 0.24698875700788592,
+    "axis": "random seed 108"
+   },
+   {
+    "pooled": 0.15818638454827083,
+    "anderson_hsiao": -0.007855269448253599,
+    "artefact": 0.16604165399652443,
+    "axis": "random seed 109"
+   },
+   {
+    "pooled": 0.1883236096313479,
+    "anderson_hsiao": 0.05700479848233442,
+    "artefact": 0.13131881114901348,
+    "axis": "random seed 110"
+   },
+   {
+    "pooled": 0.2737134579403512,
+    "anderson_hsiao": 0.036216909455017036,
+    "artefact": 0.23749654848533414,
+    "axis": "random seed 111"
+   },
+   {
+    "pooled": 0.18150966608843613,
+    "anderson_hsiao": 0.0027962505439270337,
+    "artefact": 0.1787134155445091,
+    "axis": "random seed 112"
+   },
+   {
+    "pooled": 0.14519907652914626,
+    "anderson_hsiao": -0.10553076439211305,
+    "artefact": 0.25072984092125933,
+    "axis": "random seed 113"
+   },
+   {
+    "pooled": 0.2431275178761997,
+    "anderson_hsiao": 0.02259231933133712,
+    "artefact": 0.2205351985448626,
+    "axis": "random seed 114"
+   },
+   {
+    "pooled": 0.2499589363045802,
+    "anderson_hsiao": 0.012889524977096977,
+    "artefact": 0.23706941132748321,
+    "axis": "random seed 115"
+   },
+   {
+    "pooled": 0.05991211000999737,
+    "anderson_hsiao": -0.1030856300337148,
+    "artefact": 0.16299774004371217,
+    "axis": "random seed 116"
+   },
+   {
+    "pooled": 0.17468044530087332,
+    "anderson_hsiao": -0.0145484960343468,
+    "artefact": 0.1892289413352201,
+    "axis": "random seed 117"
+   },
+   {
+    "pooled": 0.1470363859762717,
+    "anderson_hsiao": -0.03129732104402429,
+    "artefact": 0.178333707020296,
+    "axis": "random seed 118"
+   },
+   {
+    "pooled": 0.324864964826119,
+    "anderson_hsiao": 0.05739191479298941,
+    "artefact": 0.2674730500331296,
+    "axis": "random seed 119"
+   },
+   {
+    "pooled": 0.030024339260656317,
+    "anderson_hsiao": 0.01709264066890377,
+    "artefact": 0.012931698591752548,
+    "axis": "permuted shock, seed 7"
+   }
+  ],
+  "placebo_median": 0.18283467073384774,
+  "placebo_min": 0.012931698591752548,
+  "placebo_max": 0.2674730500331296,
+  "L1_artefact": 0.0039490037638915095,
+  "passes": true,
+  "fails_explicitly": false
+ },
+ "V4": {
+  "pooled": 0.1174920825682632,
+  "anderson_hsiao": 0.011374328353972243,
+  "artefact": 0.10611775421429095,
+  "ci": [
+   0.10052626854879243,
+   0.1119041814510441
+  ],
+  "L1_artefact": 0.0039490037638915095,
+  "L1_ci": [
+   -0.0015768322571105056,
+   0.009979975171793217
+  ],
+  "L0_artefact": 0.17588251435304975,
+  "passes": false
+ },
+ "D": {
+  "clipped_share": {
+   "L0": 0.012812154052321854,
+   "L1": 0.007169783837324477,
+   "L1~": 0.007100448639515236
+  },
+  "normal_sd_quantiles": {
+   "0.1": 0.003507064265338322,
+   "0.25": 0.0050198999778933474,
+   "0.5": 0.0070337616880247235,
+   "0.75": 0.009444307608451665,
+   "0.9": 0.011796429652478123
+  },
+  "projection_sd_all": 0.008394162761691602,
+  "lag1_corr_projection": -0.22026462151452522,
+  "shock_share_by_season": {
+   "2017": 0.0,
+   "2018": 0.962,
+   "2019": 0.314,
+   "2020": 0.82,
+   "2021": 0.026,
+   "2022": 0.939,
+   "2023": 0.127,
+   "2024": 0.0,
+   "2025": 0.988
+  }
+ },
+ "reference": {
+  "L0": {
+   "pooled": 0.1562217503175083,
+   "anderson_hsiao": -0.019660764035541456,
+   "artefact": 0.17588251435304975
+  },
+  "L1": {
+   "pooled": -0.0027841784719366955,
+   "anderson_hsiao": -0.006733182235828205,
+   "artefact": 0.0039490037638915095,
+   "ci": [
+    -0.0015768322571105056,
+    0.009979975171793217
+   ]
+  },
+  "L1_noise_twin": {
+   "pooled": 0.10277121801540175,
+   "anderson_hsiao": -0.022132926574072585,
+   "artefact": 0.12490414458947433
+  }
+ },
+ "verdict": "stress measure, helps stands"
+}
