@@ -1,0 +1,22 @@
+{
+ "model": "THOR-1.0-base (thor_v1_base, S1GRD + S2L2A, ground cover 1920 m (central crop), patch 8, merge mean)",
+ "dim": 768,
+ "params_m": 94.1,
+ "torch": "2.2.2",
+ "nonfinite": 0,
+ "s_per_chip_median": 4.21,
+ "chips": 444,
+ "thor": {
+  "n": 222,
+  "cos_same_median": 0.9246510863304138,
+  "cos_random_median": 0.9012513756752014,
+  "share_same_above_random_median": 0.7252252252252253
+ },
+ "labels_read": false,
+ "terramind_same_parcels": {
+  "n": 222,
+  "cos_same_median": 0.9369692802429199,
+  "cos_random_median": 0.8905060887336731,
+  "share_same_above_random_median": 0.7342342342342343
+ }
+}
