@@ -1,0 +1,96 @@
+# THOR imagery pass: a further chip-based foundation model for harvest and option detection
+
+**Status: REGISTERED 18 December 2026, approved by the project lead (with the pilot and its downloads), before anything was installed, downloaded or run for THOR. Applies to
+Addendum 3 ([w3_4_esa_models_protocol.md](w3_4_esa_models_protocol.md)) and WP1 Addendum F
+([wp1_addendum_f_complementarity_draft.md](../../wp1_regional_signal/results/wp1_addendum_f_complementarity_draft.md));
+it changes none of their rules.**
+
+## Why
+THOR (Forgaard et al., 2026, arXiv:2601.16011; Norwegian Computing Center with ESA Φ-lab funding) is a recent model
+pretrained on Sentinel-1, Sentinel-2 and Sentinel-3 (OLCI and SLSTR) together, with resolution chosen at inference.
+It is the best new candidate in the model review of 18 December (`docs/gfm_landscape_2026_12_18.md`, private): a
+further rung for the ladder, and, if Sentinel-3 can be used, a tool with a niche no current tool has (near-daily
+coarse looks in cloudy seasons).
+
+## What was checked before drafting (18 December 2026; model card, code repositories, paper)
+- **Weights:** `FM4CS/THOR-1.0-base` on Hugging Face, licence field Apache-2.0; core code MIT; TerraTorch extension
+  `thor_terratorch_ext` (Apache-2.0), loaded with `BACKBONE_REGISTRY.build("thor_v1_base", ...)`.
+- **Architecture:** FlexiViT; base = 12 layers, 768 dimensions (paper supplement, Table S.6, about 94M parameters;
+  to be confirmed on the loaded model in the pilot).
+- **Inputs:** Sentinel-2 L2A (13 bands named in the pretraining config), Sentinel-1 VV/VH (sigma-naught), Sentinel-3
+  OLCI Oa01–Oa21 at 240 m and SLSTR S1–S9 at 480/960 m, both from **Level-1** products. The paper states the model can
+  use any subset of bands (one patch projection per band); fine-tuning ablations used Sentinel-1 only, Sentinel-2 only,
+  and both.
+- **Time:** single-date. The model "does not explicitly model time"; benchmarks are single-date.
+- **Not found in the public material:** band normalisation statistics, Sentinel-1 scale (dB or linear), behaviour with
+  a missing modality at inference without fine-tuning. These are settled in the pilot or the run does not go ahead.
+- **Environment:** the extension pins `terratorch==1.2.5` and a git branch of THOR (`fused_alibi`); the project's
+  `.venv-fm` has TerraTorch 1.2.16 and PyTorch 2.2.2 (the last for this Intel Mac; THOR needs ≥ 2.2.2, so it fits).
+
+## Correction to the model review
+**Without Sentinel-3, THOR is another single-date Sentinel-1 + Sentinel-2 model, like TerraMind.** Its cloud-gap niche
+depends entirely on Sentinel-3 Level-1, which Planetary Computer does not serve (it serves Sentinel-3 Level-2 only, to
+be confirmed in the pilot); Level-1 comes from the Copernicus Data Space or EUMETSAT, which need an account. The project
+lead decides on access; the assistant does not create accounts or sign in. Sentinel-3 is therefore a **second stage**,
+not part of the main run.
+
+## Stage 0: pilot (feasibility only; no labels or outcomes read)
+On the 200 TerraMind pilot parcels, seasons 2018 and 2025:
+1. A separate environment `.venv-thor` if the extension cannot be installed in `.venv-fm` without changing TerraTorch
+   there (the running extraction must not be touched).
+2. Load THOR-base; confirm 768 dimensions, the band names, the normalisation statistics (from the code) and the
+   Sentinel-1 scale.
+3. Embed the TerraMind pilot composites rebuilt with the registered code: 224 × 224 chips at 10 m (ground cover
+   2,240 m, inside the pretraining range of 960–46,080 m), patch size 8 (28 × 28 tokens, within the 1,296-token budget),
+   Sentinel-2 L2A + Sentinel-1; field embedding = mean of the 4 × 4 centre tokens (320 m, as TerraMind and Clay).
+4. Report time per chip, non-finite values, and field identity across seasons (same-field against random-pair cosine).
+5. **Sentinel-3 check (no download):** list which Sentinel-3 Level-1 OLCI/SLSTR collections are reachable without an
+   account; none is fetched.
+
+**Gate after the pilot (project lead):** go / no-go for Stage 1, the environment route (A or B below), and whether to
+seek Sentinel-3 access.
+
+## Stage 1: Sentinel-1 + Sentinel-2 run
+**Harvest (Addendum F) first, at almost no imagery cost.** The Addendum F extraction (`wp1_f_extract.py`, 28,800
+field-seasons, 2018–2025, cutoffs 15 July and 31 August) has not started; it builds exactly the Sentinel-2 L2A +
+Sentinel-1 composites THOR needs.
+- **Route A (preferred):** THOR is added as a third encoder in that run, in the same process. Same composites, chips,
+  field-embedding rule, float32. No extra download.
+- **Route B (if THOR cannot share the environment):** the run writes, as a by-product, exact per-field copies of what
+  THOR needs and THOR embeds them in its own environment. A 224 × 224 chip is too large to store for 28,800
+  field-seasons (about 35 GB), so Route B stores only what the pilot shows is needed; if that still does not fit within
+  the disk guard, it goes to the project Drive, or THOR waits for a separate pass.
+
+**Option detection (Addendum 3 sample): a separate fetch pass,** because the TerraMind/Clay chips are not kept: about
+5–6 days on the laptop for the W3-4 sample (4,852 block-seasons). The project lead decides after the harvest results
+whether it is worth it.
+
+## Analyses and readings (existing rules, no new rule)
+- **Harvest (Addendum F):** THOR enters as further arms beside TerraMind and Clay: alone, with the indices, the cloud
+  hand-off (L0 where the season is clear, THOR otherwise), and in the stack (A5, which is extended by THOR's PCA
+  components). Addendum F's adopt rule, margin and dry-year rule apply unchanged; THOR is added to its Holm family.
+- **Option detection (if the pass is run):** THOR as an L1 rung, N + THOR as L1+, and THOR appended to the router pool
+  after the W3-L tools, under W3-L's readings.
+- **Legacy:** not applicable (single seasons 2018–2025 would need annual composites for 2017–2025; not proposed).
+
+## Stage 2 (optional): Sentinel-3
+Only if the project lead obtains access. A separate record entry fixes the products (OLCI and SLSTR Level-1, as THOR's
+pretraining), the compositing (clear-sky median over the same window) and the reading: THOR with Sentinel-3 against
+THOR without it, in cloudy seasons (below-median clear Sentinel-2 looks) and overall. That is the test of the cloud-gap
+niche.
+
+## Order and resources
+- The pilot can run now on CPU without touching the running TerraMind/Clay extraction (200 parcels, about 1 hour of
+  imagery fetch, at a time of the lead's choosing). Stage 1 harvest runs with the Addendum F extraction after
+  TerraMind/Clay finish (about 21 December).
+- Downloads: the weights (about 0.4 GB for base, to be confirmed) and the Python packages. **Needs the project lead's
+  permission** before any download.
+
+## Known before this draft
+All published results; the TerraMind and Clay pilots and run settings; no THOR output of any kind.
+
+## Record
+| Date | Entry | Note |
+|---|---|---|
+| 2026-12-18 | Drafted at the project lead's request | For approval |
+| 2026-12-18 | **Approved by the project lead and registered; Stage 0 pilot and its downloads (weights, packages) approved** | Registered |
