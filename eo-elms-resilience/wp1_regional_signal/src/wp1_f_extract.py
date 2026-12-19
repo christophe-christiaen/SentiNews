@@ -12,6 +12,10 @@ Sample   shared/data/parcels/wp1_f_sample.parquet (wp1_f_sample.py): 28,800 fiel
 Usage    PYTHONPATH=third_party/clay python wp1_f_extract.py [--limit N] [--workers 3] [--seasons 2018,...]
 Output   shared/data/embeddings/wp1f/{jul15,aug31}/{tm,clay,qa}/{season}_{bx}_{by}.parquet   (not public; resumable:
          a task is done when both cutoffs' QA files exist)
+THOR     --thor-spool DIR (added 19 December 2026, w3_4_thor_pass_protocol.md Stage 1; default off = run unchanged): per
+         block-season and cutoff, the central 192 x 192 px of each field's chip (S2 12 bands, S1 VV/VH, float32) and the
+         parcel references go to DIR/{cutoff}_{season}_{bx}_{by}.npz for wp1_f_thor_worker.py (.venv-thor), written
+         before the QA file; the run waits while DIR holds more than --spool-cap-gb.
 """
 import argparse, os, sys, time, traceback, warnings
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -102,6 +106,28 @@ def chips(task):
     return task, blk, out
 
 
+THOR_C0, THOR_PX = 16, 192                                     # central 1,920 m of the 224 px chip (THOR pilot settings)
+
+
+def spool_size(d):
+    return sum(os.path.getsize(os.path.join(d, f)) for f in os.listdir(d) if f.endswith('.npz'))
+
+
+def spool(d, cap, task, blk, out):
+    """Exact copies of what THOR needs, one file per cutoff; atomic (tmp + rename), so the worker never sees part of a file."""
+    (bx, by), s = task
+    while spool_size(d) > cap:                                    # bounded: wait for the THOR worker
+        time.sleep(30)
+    a, b = THOR_C0, THOR_C0 + THOR_PX
+    for t in CUTOFFS:
+        C2, C1 = out[t][0], out[t][1]
+        f = os.path.join(d, f'{t}_{s}_{bx}_{by}.npz')
+        with open(f + '.tmp', 'wb') as fh:
+            np.savez(fh, s2=np.ascontiguousarray(C2[:, :, a:b, a:b]), s1=np.ascontiguousarray(C1[:, :, a:b, a:b]),
+                     parcref=np.asarray(blk.parcref.values).astype(str))
+        os.replace(f + '.tmp', f)
+
+
 def load_models():
     """As in the registered W3-4 run (same weights, constants check and float32), into the fm module's globals."""
     from terratorch.registry import BACKBONE_REGISTRY
@@ -135,6 +161,8 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--workers', type=int, default=3)
     ap.add_argument('--seasons', default=','.join(map(str, range(2018, 2026))))
     ap.add_argument('--dry', action='store_true', help='build and count tasks only (no models, no imagery)')
+    ap.add_argument('--thor-spool', default='', help='spool directory for the THOR worker (default off)')
+    ap.add_argument('--spool-cap-gb', type=float, default=4.0)
     a = ap.parse_args()
     for t in CUTOFFS:
         for d in ('tm', 'clay', 'qa'): os.makedirs(os.path.join(OUTROOT, t, d), exist_ok=True)
@@ -161,6 +189,8 @@ def main():
             fu = next(as_completed(live)); t = live.pop(fu)
             try:
                 task, blk0, out = fu.result()
+                if a.thor_spool:                                  # before the QA files that mark the task done
+                    os.makedirs(a.thor_spool, exist_ok=True); spool(a.thor_spool, a.spool_cap_gb * 1e9, task, blk0, out)
                 for tag in CUTOFFS:                               # embedding runs in this thread only
                     fm.OUT = os.path.join(OUTROOT, tag)
                     fm.embed(task, blk0, *out[tag])
