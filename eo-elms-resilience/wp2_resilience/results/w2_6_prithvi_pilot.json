@@ -1,0 +1,173 @@
+{
+ "identity": {
+  "hls 2020 vs 2025": {
+   "same": 0.9605693817138672,
+   "random": 0.8849129676818848,
+   "share_same_above_random_median": 0.98
+  },
+  "hlslike 2018 vs 2025": {
+   "same": 0.9520459175109863,
+   "random": 0.8876645565032959,
+   "share_same_above_random_median": 0.95
+  },
+  "hlslike 2020 vs 2025": {
+   "same": 0.9588615894317627,
+   "random": 0.8899507522583008,
+   "share_same_above_random_median": 0.975
+  }
+ },
+ "route_agreement": {
+  "2020 hls vs hlslike": {
+   "same": 0.9902549386024475,
+   "random": 0.8835818767547607,
+   "share_same_above_random_median": 1.0
+  },
+  "2025 hls vs hlslike": {
+   "same": 0.9929721355438232,
+   "random": 0.8863543272018433,
+   "share_same_above_random_median": 1.0
+  }
+ },
+ "token_sharing_share": 0.085,
+ "embed_s_per_chip_median": 6.6301668882369995,
+ "nonfinite_embeddings": 0,
+ "fetch_s": {
+  "hlslike_2018": 1070.8,
+  "hls_2020": 553.9,
+  "hlslike_2020": 1001.6,
+  "hls_2025": 735.8,
+  "hlslike_2025": 1866.2
+ },
+ "frames": {
+  "hlslike_2018_4": {
+   "s2": 32,
+   "landsat": 8,
+   "obs_days": 15,
+   "nan_share": 0.0004526195463194929
+  },
+  "hlslike_2018_5": {
+   "s2": 36,
+   "landsat": 10,
+   "obs_days": 18,
+   "nan_share": 4.2780675455528636e-06
+  },
+  "hlslike_2018_6": {
+   "s2": 36,
+   "landsat": 8,
+   "obs_days": 16,
+   "nan_share": 6.559703569847724e-06
+  },
+  "hlslike_2018_7": {
+   "s2": 39,
+   "landsat": 8,
+   "obs_days": 17,
+   "nan_share": 1.1408180121474302e-06
+  },
+  "hls_2020_4": {
+   "s30": 21,
+   "l30": 11,
+   "obs_days": 12,
+   "nan_share": 7.18715347652881e-05
+  },
+  "hls_2020_5": {
+   "s30": 36,
+   "l30": 10,
+   "obs_days": 16,
+   "nan_share": 0.00026752182384857237
+  },
+  "hls_2020_6": {
+   "s30": 27,
+   "l30": 7,
+   "obs_days": 12,
+   "nan_share": 0.0006576815840029936
+  },
+  "hls_2020_7": {
+   "s30": 32,
+   "l30": 5,
+   "obs_days": 13,
+   "nan_share": 0.008084977252088838
+  },
+  "hlslike_2020_4": {
+   "s2": 36,
+   "landsat": 8,
+   "obs_days": 17,
+   "nan_share": 1.1978589127548018e-05
+  },
+  "hlslike_2020_5": {
+   "s2": 39,
+   "landsat": 8,
+   "obs_days": 17,
+   "nan_share": 1.7682679188285167e-05
+  },
+  "hlslike_2020_6": {
+   "s2": 36,
+   "landsat": 8,
+   "obs_days": 16,
+   "nan_share": 2.9946472818870042e-05
+  },
+  "hlslike_2020_7": {
+   "s2": 36,
+   "landsat": 8,
+   "obs_days": 16,
+   "nan_share": 0.00012263793630584876
+  },
+  "hls_2025_4": {
+   "s30": 52,
+   "l30": 28,
+   "obs_days": 27,
+   "nan_share": 0.0
+  },
+  "hls_2025_5": {
+   "s30": 47,
+   "l30": 22,
+   "obs_days": 23,
+   "nan_share": 0.00025297639419369263
+  },
+  "hls_2025_6": {
+   "s30": 50,
+   "l30": 13,
+   "obs_days": 19,
+   "nan_share": 0.0003339744730561602
+  },
+  "hls_2025_7": {
+   "s30": 49,
+   "l30": 11,
+   "obs_days": 20,
+   "nan_share": 0.0008932605035114378
+  },
+  "hlslike_2025_4": {
+   "s2": 57,
+   "landsat": 19,
+   "obs_days": 26,
+   "nan_share": 0.0
+  },
+  "hlslike_2025_5": {
+   "s2": 53,
+   "landsat": 18,
+   "obs_days": 25,
+   "nan_share": 5.0766401540560643e-05
+  },
+  "hlslike_2025_6": {
+   "s2": 54,
+   "landsat": 12,
+   "obs_days": 21,
+   "nan_share": 1.7112270182211453e-06
+  },
+  "hlslike_2025_7": {
+   "s2": 60,
+   "landsat": 16,
+   "obs_days": 24,
+   "nan_share": 0.0
+  }
+ },
+ "pilot_area_km2": 3155.6304,
+ "projection": {
+  "legacy_chips_per_season": 2865,
+  "legacy_seasons": 9,
+  "legacy_hours_hlslike_all_years": 157.2,
+  "legacy_hours_hls_2020_2025_plus_hlslike_2017_2019": 128.1,
+  "addendum_f_chip_seasons": 13224,
+  "addendum_f_hours_per_cutoff_hls_route": 58.3,
+  "note": "fetch scaled by area from the pilot (one region, one machine); sequential; excludes overlap savings and network variation"
+ }
+}
