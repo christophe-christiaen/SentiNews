@@ -1,4 +1,4 @@
-# Addendum F amendment (draft): a Prithvi-EO-2.0 arm (A6) and reading H6
+# Addendum F amendment: a Prithvi-EO-2.0 arm (A6) and reading H6
 
 **Status: REGISTERED 21 December 2026, approved by the project lead unchanged; added as a record row of
 [wp1_addendum_f_complementarity_draft.md](wp1_addendum_f_complementarity_draft.md) before any arm is scored. No arm has
