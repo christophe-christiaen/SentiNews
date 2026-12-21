@@ -5,7 +5,7 @@ Same computation as gee_s2_parcels.py (same s2_stack: Cloud Score+ / SCL mask, h
 each square x year is split into chunks of CHUNK parcels requested with getInfo(); results are written locally:
   shared/data/s2/gee_local/s2_<square>_<year>.csv     (same columns as the Drive exports)
 Square-years already exported to Drive (COMPLETED batch tasks) are skipped unless --all.
-Usage: python gee_s2_interactive.py --project ee-natusjatkachenko03 [--workers 8] [--only 10_8_2022]
+Usage: python gee_s2_interactive.py --project <YOUR_GEE_PROJECT> [--workers 8] [--only 10_8_2022]
 """
 import argparse, os, time
 from concurrent.futures import ThreadPoolExecutor, as_completed

@@ -3,7 +3,7 @@ CC BY 4.0) in Scotland (120,000) and Northern Ireland (60,000), as centroid poin
 the dataset's own uniform `random` property below a fixed threshold, so the draw is reproducible.
 
 Output  shared/data/parcels/ukfields_sample.parquet (parcref = 'UKF_<fid>', nation, x, y (BNG), area_m2, frac)
-Usage   python build_ukfields_sample.py --project ee-natusjatkachenko03
+Usage   python build_ukfields_sample.py --project <YOUR_GEE_PROJECT>
 """
 import argparse, json, os, time
 import numpy as np, pandas as pd, geopandas as gpd, ee

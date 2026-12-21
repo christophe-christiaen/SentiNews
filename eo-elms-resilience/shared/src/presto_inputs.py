@@ -5,7 +5,7 @@ SRTM elevation, slope; 15 m buffer mean at the parcel point. One file per 50 km 
 
 Input   shared/data/parcels/wp3_detection_parcels.parquet
 Output  shared/data/presto/inputs/i_<square>_<season>.parquet
-Usage   python presto_inputs.py --project ee-natusjatkachenko03 [--seasons 2025 2019 2018 2020]
+Usage   python presto_inputs.py --project <YOUR_GEE_PROJECT> [--seasons 2025 2019 2018 2020]
 """
 import argparse, os, time
 from concurrent.futures import ThreadPoolExecutor

@@ -6,7 +6,7 @@ Value at the 10 m pixel containing the parcel point (the same point as the Senti
   WP1  farming-system context per region; WP2  year-to-year change of a field's embedding = change of land use
 
 Output: shared/data/embeddings/parcels/aef_<square>_<year>.parquet (parcref, A00..A63 as float32)
-Usage:  python gee_embeddings_parcels.py --project ee-natusjatkachenko03 [--workers 12 --parallel-squares 5 --only 9_2_2024]
+Usage:  python gee_embeddings_parcels.py --project <YOUR_GEE_PROJECT> [--workers 12 --parallel-squares 5 --only 9_2_2024]
 """
 import argparse, os, time
 from concurrent.futures import ThreadPoolExecutor, as_completed

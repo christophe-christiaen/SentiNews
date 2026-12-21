@@ -4,7 +4,7 @@ the cereal parcels (cell_id_data), summed over max(0, Tmax - 30 C) for 1 June-15
 (dd30_aug31), seasons 2017-2026. Same sampling as fetch_era5land.py.
 
 Output  shared/data/weather/era5land_degreedays.parquet   cell_id, year, dd30_jul15, dd30_aug31
-Usage   python fetch_era5land_degreedays.py --project ee-natusjatkachenko03
+Usage   python fetch_era5land_degreedays.py --project <YOUR_GEE_PROJECT>
 """
 import argparse, os
 import pandas as pd, ee

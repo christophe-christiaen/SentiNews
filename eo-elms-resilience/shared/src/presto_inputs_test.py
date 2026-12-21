@@ -7,7 +7,7 @@ elevation and slope. NDVI is computed later from B8 and B4. Normalisation follow
 
 Input   data/raw/tessera_test/points.csv (same square as the TESSERA test)
 Output  data/raw/presto_test/inputs_<year>.csv; timing printed
-Usage   python presto_inputs_test.py --project ee-natusjatkachenko03 --year 2022
+Usage   python presto_inputs_test.py --project <YOUR_GEE_PROJECT> --year 2022
 """
 import argparse, os, time
 from concurrent.futures import ThreadPoolExecutor

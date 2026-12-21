@@ -5,7 +5,7 @@ cereal files are not changed.
 Output  shared/data/weather/era5land_monthly_grass.parquet, era5land_heatdays_grass.parquet (new cells only)
         shared/data/weather/grass_era5_cell.parquet (parcref, cell_id, cell_id_data)
         shared/data/weather/cell_year_shocks_grass.parquet (shocks for every grassland cell, same definitions)
-Usage   python fetch_era5land_grass.py --project ee-natusjatkachenko03
+Usage   python fetch_era5land_grass.py --project <YOUR_GEE_PROJECT>
 """
 import argparse, os
 import numpy as np, pandas as pd, ee

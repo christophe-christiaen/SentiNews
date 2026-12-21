@@ -13,7 +13,7 @@ Summer (ECMWF/ERA5_LAND/DAILY_AGGR, June-August): hot_days_28, hot_days_30 = day
 Output  shared/data/weather/era5land_monthly.parquet    cell_id, year, month, variables
         shared/data/weather/era5land_heatdays.parquet   cell_id, year, hot_days_28, hot_days_30
         shared/data/weather/parcel_era5_cell.parquet    parcref -> cell_id (cereal parcels)
-Usage   python fetch_era5land.py --project ee-natusjatkachenko03 [--years 2026]   # --years updates only those years
+Usage   python fetch_era5land.py --project <YOUR_GEE_PROJECT> [--years 2026]   # --years updates only those years
 """
 import argparse, os, time
 import numpy as np, pandas as pd, ee

@@ -7,7 +7,7 @@ Per season Y: july_Y = mean of composites starting in July; peak_Y = maximum of 
 small parcels share a pixel: a limitation, stated in the results).
 
 Output: shared/data/modis_parcels/modis_<square>.csv (parcref, july_2001..2026, peak_2001..2026)
-Usage:  python gee_modis_parcels.py --project ee-natusjatkachenko03 [--workers 12 --parallel-squares 5 --only 10_8]
+Usage:  python gee_modis_parcels.py --project <YOUR_GEE_PROJECT> [--workers 12 --parallel-squares 5 --only 10_8]
 """
 import argparse, os, time
 from concurrent.futures import ThreadPoolExecutor, as_completed

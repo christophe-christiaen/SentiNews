@@ -10,7 +10,7 @@ Orbit mix changes over time (Sentinel-1B lost in December 2021): anomalies are b
 own normal for the same period of the year, and the pass count is kept for checks.
 
 Output: shared/data/s1/gee_local/s1_<square>_<season>.csv
-Usage:  python gee_s1_interactive.py --project ee-natusjatkachenko03 [--workers 12 --parallel-squares 5 --only 10_8_2024]
+Usage:  python gee_s1_interactive.py --project <YOUR_GEE_PROJECT> [--workers 12 --parallel-squares 5 --only 10_8_2024]
 """
 import argparse, os, time
 from concurrent.futures import ThreadPoolExecutor, as_completed

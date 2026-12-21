@@ -11,9 +11,9 @@ Per task, in Earth Engine:
 Output: Drive folder DRIVE_FOLDER, one CSV per task: parcref, ndvi_p01..p12, ndre_p01..p12, ndmi_p01..p12, n_p01..p12
 
 Usage
-  python gee_s2_parcels.py --project ee-natusjatkachenko03 --test            # one square, 2022, waits for the result
-  python gee_s2_parcels.py --project ee-natusjatkachenko03 --submit          # all squares x years (skips submitted)
-  python gee_s2_parcels.py --project ee-natusjatkachenko03 --status
+  python gee_s2_parcels.py --project <YOUR_GEE_PROJECT> --test            # one square, 2022, waits for the result
+  python gee_s2_parcels.py --project <YOUR_GEE_PROJECT> --submit          # all squares x years (skips submitted)
+  python gee_s2_parcels.py --project <YOUR_GEE_PROJECT> --status
 """
 import argparse, json, os, time
 import numpy as np, pandas as pd, ee

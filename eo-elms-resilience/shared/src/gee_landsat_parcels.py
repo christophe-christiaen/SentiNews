@@ -7,7 +7,7 @@ SR = DN * 0.0000275 - 0.2. Per season Y: july_Y = median of clear NDVI 1 July-15
 pixel containing the parcel point. No cross-sensor coefficients (cell x season effects absorb season-wide offsets).
 
 Output: shared/data/landsat_parcels/landsat_<square>.csv
-Usage:  python gee_landsat_parcels.py --project ee-natusjatkachenko03 [--workers 4 --parallel-squares 3 --only 10_8]
+Usage:  python gee_landsat_parcels.py --project <YOUR_GEE_PROJECT> [--workers 4 --parallel-squares 3 --only 10_8]
 """
 import argparse, os, time
 from concurrent.futures import ThreadPoolExecutor

@@ -11,8 +11,8 @@ like a change in soil wetness.
 Output: shared/data/s1/gee_orbit/s1o_<square>_<season>.csv
         with --platform A: shared/data/s1/gee_orbit_1A/ (Sentinel-1A passes only; used for 2026, when Sentinel-1C
         passes read darker than 1A over these fields, see shared/results/s1_orbit_panel_quality.md)
-Usage:  python gee_s1_orbit.py --project ee-natusjatkachenko03 [--workers 12 --parallel-squares 5 --only 10_8_2024]
-        python gee_s1_orbit.py --project ee-natusjatkachenko03 --platform A --seasons 2026
+Usage:  python gee_s1_orbit.py --project <YOUR_GEE_PROJECT> [--workers 12 --parallel-squares 5 --only 10_8_2024]
+        python gee_s1_orbit.py --project <YOUR_GEE_PROJECT> --platform A --seasons 2026
 """
 import argparse, math, os, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
