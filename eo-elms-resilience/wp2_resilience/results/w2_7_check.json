@@ -1,0 +1,10 @@
+{
+ "tile_seasons": 450,
+ "median_fetch_s": 145.95,
+ "median_embed_s": 10.565,
+ "projected_cache_gb": 195.30896181837622,
+ "projected_hours_one_worker": 1341.5968859444442,
+ "checks": 1984,
+ "all_same": true,
+ "nonfinite": 0
+}
