@@ -47,3 +47,5 @@ Sentinel-2 under cloud).
 |---|---|---|
 | 2026-12-21 | Draft written after the W2-6 gate; nothing run, scored or downloaded | Draft |
 | 2026-12-21 | **Approved by the project lead and registered**, unchanged; record row added to Addendum F | Registration |
+| 2026-12-23 | Frame code for A6 recorded in the W2-7 record (`wp2_resilience/src/w2_7_prithvi_extract.py`, sets b and c); window boundaries 23/23/23/23 days (15 July) and 35/35/34/35 days (31 August); location coordinates at the tile centre (deviation from "as W2-6/W2-7" wording, logged there). Nothing fetched | Code |
+| 2026-12-31 | **Arm A6 withdrawn by the project lead before scoring**; reason and status in the Addendum F record. H6 is not answered | Withdrawn |
