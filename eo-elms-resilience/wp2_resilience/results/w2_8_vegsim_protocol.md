@@ -65,3 +65,4 @@ GreenEarthNet's Contextformer (weights 2.45 GB, MIT, needs image cubes) is consi
 | Date | Entry | Type |
 |---|---|---|
 | 2027-01-01 | **Approved by the project lead and registered**, with the download and the Earth Engine exports it names. Nothing downloaded, exported or computed yet | Registration |
+| 2027-01-01 | **Stage 0: STOPPED at step 2.** Repository downloaded (commit 4f0a1a332ece471a534c009d77a3ee71ac37fac1, 14.2 MB, SHA-256 931c82cd…e42a) and the checkpoint opened with weights-only loading. The model was trained on min-max scaled inputs (`apply_scaling: true`), but the scaler file is not in the repository, the checkpoint or the configuration, nor is the table that codes climate classes. Without them the released weights cannot be run as published. As registered: no guessed scaling, no Stage 1 or 2, **no Earth Engine export for VegSim**. The smoke test (step 3) was not run. Options go to the project lead | Stop |
